@@ -24,6 +24,7 @@
 - `longform: true`：出现在长文章目录中；短记录使用 `false`。
 - `rating`：填写数字，如 `3.5`，网页会显示 `★★★☆`；未评分继续使用 `null`。
 - `metadata`：按既有的电影、音乐或歌剧字段填写。
+- `Venue`：场馆确定时只填音乐厅或机构名称，如 `Elbphilharmonie`、`Laeiszhalle`，不加 `Großer Saal`、`Kleiner Saal` 等具体厅名。
 - 私人草稿请放在 `content/drafts/`，这个目录不会同步到公共仓库。`content/entries/` 和 `content/translations/en/` 只存放 `draft: false` 的公开定稿；如果误放草稿，提交检查会阻止同步。
 
 `slug` 决定网页地址，统一使用 `主题-类型-日期-描述`，类型填单数 `article` 或 `log`，日期为首次命名时的 `publicationDate`，描述使用小写英文及连字符。无发布日期的短记录使用 `undated`，不要用制作年份或演出日期推测发布日期。

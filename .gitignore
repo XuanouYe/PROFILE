@@ -13,6 +13,7 @@ dist/
 .obsidian/plugins/
 .obsidian/appearance.json
 .trash/
+*.base
 
 # Machine-local secrets
 .env

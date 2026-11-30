@@ -8,7 +8,7 @@ language: en
 subject: music
 longform: false
 medium: live
-rating: 2
+rating: 3
 metadata:
   Programme: |-
     David Philip Hefti：Shifting Ground — Atmospheres for Large Orchestra
