@@ -70,7 +70,7 @@ Kleber Mendonça Filho · 2025
 
 Aleksandre Koberidze · 2025
 
-![Still from Dry Leaf](<https://m.media-amazon.com/images/M/MV5BN2MwYTEzMzMtYTRmOC00NDk5LWJhNDQtYTE5ZGMzNTY4NzQwXkEyXkFqcGc%40._V1_.jpg> "[Image source](https://www.imdb.com/title/tt37537636/)")
+![Still from Dry Leaf](<https://legacy.tank.tv/media/zmnfmloz/120-127-feature_locarno-cici-peng_b2.jpg?v=1dc60612641f5d0> "[Image source](https://legacy.tank.tv/magazine/issue-105/features/locarno)")
 
 
 
