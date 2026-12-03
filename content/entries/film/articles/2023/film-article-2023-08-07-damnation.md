@@ -10,9 +10,9 @@ subject: film
 longform: true
 rating: 4
 metadata:
-  Film: "|-
+  Film: |-
     Damnation
-    Kárhozat"
+    Kárhozat
   Director: "Béla Tarr"
   Year: 1988
 ---
