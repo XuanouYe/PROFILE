@@ -1,8 +1,8 @@
 ---
-title: "Discrete Time and Reality in Béla Tarr’s Damnation"
+title: "Discrete Time and Reality in Béla Tarr's Damnation"
 slug: film-article-2023-08-07-damnation
 publicationDate: 2023-08-07
-excerpt: "An early work from the period of Béla Tarr's stylistic transformation, *Damnation* is generally regarded as a precursor to *Sátántangó*."
+excerpt: "An early work from the period of Béla Tarr's stylistic transformation, Damnation is generally regarded as a precursor to Sátántangó."
 draft: false
 featured: false
 language: en
