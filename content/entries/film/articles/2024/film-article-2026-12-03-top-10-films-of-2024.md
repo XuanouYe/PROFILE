@@ -10,6 +10,9 @@ subject: film
 longform: true
 language: en
 rating: null
+related:
+  - film-article-2026-12-03-top-10-films-of-2023
+  - film-article-2026-12-03-top-10-films-of-2025
 metadata: {}
 ---
 
