@@ -1,7 +1,7 @@
 ---
-title: "Berlinale 2025: The Absence of Masculinity"
+title: "The Absence of Masculinity"
 slug: film-article-2025-02-16-ari
-publicationDate: 2025-02-16
+publicationDate: 2025-02-15
 excerpt: "The lights in the auditorium dim."
 draft: false
 featured: false
@@ -14,8 +14,6 @@ metadata:
   Director: "Léonor Serraille"
   Year: 2025
 ---
-
-*First published in Gyroscope Film (陀螺电影).*
 
 The lights in the auditorium dim. The film begins, the credits appear, and before the screen lights up we hear, over black, the harmonics of the open guitar strings being sounded in E–A–D–G–B–E. As Sor's Moonlight étude begins, we see a succession of handheld close-ups, resolutely following the muscular movements of Ari's mouth as he speaks, then lifting slightly to fix on his expression and gaze. Already Ari has taken shape: awkward, uneasy, introverted, seemingly helpless amid the surrounding clamour.
 

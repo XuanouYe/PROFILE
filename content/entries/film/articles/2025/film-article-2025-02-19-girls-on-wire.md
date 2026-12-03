@@ -1,7 +1,7 @@
 ---
-title: "Berlinale 2025: A Little Too Ridiculous"
+title: "A Little Too Ridiculous"
 slug: film-article-2025-02-19-girls-on-wire
-publicationDate: 2025-02-19
+publicationDate: 2025-02-17
 excerpt: "The interpolated passages point to the conditions in which evil has flourished in a rapidly developing society."
 draft: false
 featured: false
@@ -14,8 +14,6 @@ metadata:
   Director: "Vivian Qu"
   Year: 2025
 ---
-
-*First published in Gyroscope Film (陀螺电影).*
 
 The interpolated passages point to the conditions in which evil has flourished in a rapidly developing society. Unfortunately, they are rendered so abstractly that, however necessary they may be to the film, they never find a convincing foothold in reality. The critic Nanako considers them overused, making the film somewhat confused. But is this really the case? Each flashback arrives precisely when the present narrative needs to be interrupted: without moving to another strand, it would become tense and awkward to the point of paralysis.
 

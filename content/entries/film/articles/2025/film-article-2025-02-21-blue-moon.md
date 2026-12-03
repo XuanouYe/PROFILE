@@ -1,7 +1,7 @@
 ---
 title: "Berlinale 2025: Linklater’s Indoor Drama"
 slug: film-article-2025-02-21-blue-moon
-publicationDate: 2025-02-21
+publicationDate: 2025-02-18
 excerpt: "*Blue Moon* and *Nouvelle Vague*, the new films by the director of the Before trilogy, are surely essential viewing for cinephiles this year."
 draft: false
 featured: false
@@ -14,8 +14,6 @@ metadata:
   Director: "Richard Linklater"
   Year: 2025
 ---
-
-*First published in Gyroscope Film (陀螺电影).*
 
 *Blue Moon* and *Nouvelle Vague*, the new films by the director of the Before trilogy, are surely essential viewing for cinephiles this year. After experimenting with animation in *Apollo 10½: A Space Age Childhood* and genre comedy in *Hit Man*, Linklater returns us to his nostalgic, loquacious style through the histories of music and cinema respectively. Cinephiles are often moved by the enduring generosity and nostalgia of his films. Surprisingly, *Blue Moon* unfolds as an indoor drama: the characters move from the theatre to the bar and never leave.
 

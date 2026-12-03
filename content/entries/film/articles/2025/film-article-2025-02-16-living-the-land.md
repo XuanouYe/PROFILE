@@ -1,7 +1,7 @@
 ---
-title: "Berlinale 2025: Three Funerals and a Wedding"
+title: "Three Funerals and a Wedding"
 slug: film-article-2025-02-16-living-the-land
-publicationDate: 2025-02-16
+publicationDate: 2025-02-14
 excerpt: "Xu Chuang is a left-behind child whose parents have gone to work in the city; life in the countryside is intimately bound up with relatives and neighbours."
 draft: false
 featured: false
@@ -14,8 +14,6 @@ metadata:
   Director: "Huo Meng"
   Year: 2025
 ---
-
-*First published in Gyroscope Film (陀螺电影).*
 
 Xu Chuang is a left-behind child whose parents have gone to work in the city; life in the countryside is intimately bound up with relatives and neighbours. Unlike *Crossing the Border – Zhaoguan*, which revisits an old man's personal past through a road journey, *Living the Land* is no family saga either. In the accumulation of everyday life, the markings of time's rotation have already been quietly inscribed: birth and death, weddings and funerals. Life's rhythms are sustained through fixed rituals; individual choices are never truly permitted but disciplined and inherited, ultimately returning to a deeply rooted ethics of obligation. The three variations on death and the grave of a marriage represent the tragedy of rural China in the process of urbanisation. The villagers who witness everything remain unchanged, like ghosts; the deaths of two elderly people and the marginalised village fool are the death of a countryside abandoned by reform.
 

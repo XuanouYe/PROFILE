@@ -1,7 +1,7 @@
 ---
 title: "Berlinale 2025: A Polanski Film"
 slug: film-article-2025-02-21-mothers-baby
-publicationDate: 2025-02-21
+publicationDate: 2025-02-18
 excerpt: "Both the title and poster pay homage to Roman Polanski's *Rosemary’s Baby*."
 draft: false
 featured: false
@@ -14,8 +14,6 @@ metadata:
   Director: "Johanna Moder"
   Year: 2025
 ---
-
-*First published in Gyroscope Film (陀螺电影).*
 
 Both the title and poster pay homage to Roman Polanski's *Rosemary’s Baby*. The filmmaking method is very similar: the director has learnt Polanski's fluency, but not his control.
 

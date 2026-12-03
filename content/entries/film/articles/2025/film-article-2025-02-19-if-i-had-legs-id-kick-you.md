@@ -1,7 +1,7 @@
 ---
 title: "Berlinale 2025: Do Not Expect Too Much from A24"
 slug: film-article-2025-02-19-if-i-had-legs-id-kick-you
-publicationDate: 2025-02-19
+publicationDate: 2025-02-17
 excerpt: "At the beginning of the century, American independent cinema saw the rise of mumblecore."
 draft: false
 featured: false
@@ -14,8 +14,6 @@ metadata:
   Director: "Mary Bronstein"
   Year: 2025
 ---
-
-*First published in Gyroscope Film (陀螺电影).*
 
 At the beginning of the century, American independent cinema saw the rise of mumblecore. Mary Bronstein made the awkward, sensitive *Yeast* (2008), introducing us to herself and Greta Gerwig. Gerwig has since made *Lady Bird* and *Barbie* and become president of the Cannes jury, while Bronstein's husband Ronald helped the Safdie brothers write such well-known films as *Go Get Some Rosemary*, *Uncut Gems* and *Good Time*. Now Mary Bronstein returns to our attention with her second feature, *If I Had Legs I’d Kick You*, in the Berlinale competition.
 

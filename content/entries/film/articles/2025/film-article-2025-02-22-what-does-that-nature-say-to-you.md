@@ -1,7 +1,7 @@
 ---
 title: "Berlinale 2025: Is Life Poetry or Cinema?"
 slug: film-article-2025-02-22-what-does-that-nature-say-to-you
-publicationDate: 2025-02-22
+publicationDate: 2025-02-20
 excerpt: "What does nature say to us? At the temple, Donghwa speaks about how we experience the world with our bodies."
 draft: false
 featured: false
@@ -14,8 +14,6 @@ metadata:
   Director: "Hong Sang-soo"
   Year: 2025
 ---
-
-*First published in Gyroscope Film (陀螺电影).*
 
 What does nature say to us? At the temple, Donghwa speaks about how we experience the world with our bodies. He gets up and leaves, and the camera tilts upward. We look at the tree that will later remind him of the burial of his future father-in-law's mother. The shot lingers for several seconds, sunlight filtering through the leaves. Hong Sang-soo seems to extend an invitation: like the clumsy poem that repeats the words about not being afraid twice, he sincerely gives himself away through this perceptible camera movement. The tree becomes cinema. It leaves an impression upon us; involuntarily recalling the poet's conversation with his girlfriend about experiencing the world bodily, we seem to compose an incoherent poem of our own.
 
