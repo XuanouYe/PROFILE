@@ -40,7 +40,7 @@ Julia Loktev · 2024
 
 ![Still from My Undesirable Friends: Part I — Last Air in Moscow](<https://www.tidf.org.tw/sites/www.tidf.org.tw/files/filmimage/my_undesirable_friends_part_i_alt_still_8_of_irina_dolinina.jpg> "[Image source](https://www.tidf.org.tw/en/films/157568)")
 
-A cinema of emotion: even knowing what is about to happen, we grow angrier as we watch. Through the portraits of various media workers, we draw close to the anxiety and fear of an approaching catastrophe. Perspective may be the least remarkable thing to praise in a documentary, yet here it is precious. As in Wang Bing's *Youth (Homecoming)*, the simple use of a few media forms allows the unease of reality to make us forget the film's duration. It moved me to tears.
+A cinema of emotion: even knowing what is about to happen, we grow angrier as we watch. Through the portraits of various media workers, we draw close to the anxiety and fear of an approaching catastrophe. Perspective may be the least remarkable thing to praise in a documentary, yet here it is precious. As in Wang Bing's *Youth (Homecoming)*, the simple use of a few media forms allows the unease of reality to make us forget the film's duration. Moved me to tears.
 
 ## No. 7 · The Shrouds
 
