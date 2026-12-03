@@ -10,12 +10,12 @@ subject: film
 longform: true
 rating: 4
 metadata:
-  Film: "Damnation (Kárhozat)"
+  Film: "|-
+    Damnation
+    Kárhozat"
   Director: "Béla Tarr"
   Year: 1988
 ---
-
-*First published on the WeChat public account Shuichao Xi (水朝夕) and in its 2022 annual, Fever Subsides (退烧).*
 
 An early work from the period of Béla Tarr's stylistic transformation, *Damnation* is generally regarded as a precursor to *Sátántangó*. Although already remarkably accomplished, in comparison with his final film, *The Turin Horse*, which consists of only thirty-two fluid and powerful long takes, the mechanical and somewhat redundant trajectories of certain shots in *Damnation* might be regarded as evidence that his style had not yet fully matured. All Tarr's subsequent features were shot in black and white, and the silence manifested here would play an increasingly important role throughout his filmography. Tarr himself has stated that he wishes to return cinema to its origins in silence. But silent cinema is not merely an art about silence—the prototype of the latter being sign language.
 
