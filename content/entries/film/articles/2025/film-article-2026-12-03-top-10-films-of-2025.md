@@ -48,7 +48,7 @@ David Cronenberg · 2024
 
 ![Still from The Shrouds](<https://gagosian.com/media/images/quarterly/david-cronenberg-the-shrouds-miriam-bale/Ym7j_A5dUg_9_4800x4800.jpg> "[Image source](https://gagosian.com/quarterly/2024/06/24/david-cronenberg-the-shrouds-miriam-bale/)")
 
-In fact, this is a thoroughly contemporary film. I can hardly see what makes it a film about the future. The corpse becomes an image, information that can be interacted with or concealed, giving rise to fascination and fear. All the speculation about politics and AI articulates the most immediate fears of today's world. Cronenberg gives them form through flesh that continually decays and corpses that continually grow. Enveloped by illusions, we cannot help becoming suspicious alongside the characters. Here the image extends the decomposition of the flesh; it is both a record and a deception. Death is transformed into information, and looking at the corpse becomes an act of intrusion.
+In fact, a thoroughly contemporary film. Can hardly see what makes it a film about the future. The corpse becomes an image, information that can be interacted with or concealed, giving rise to fascination and fear. All the speculation about politics and AI articulates the most immediate fears of today's world. Cronenberg gives them form through flesh that continually decays and corpses that continually grow. Enveloped by illusions, we cannot help becoming suspicious alongside the characters. Here the image extends the decomposition of the flesh; it is both a record and a deception. Death is transformed into information, and looking at the corpse becomes an act of intrusion.
 
 ## No. 6 · Two Seasons, Two Strangers
 
