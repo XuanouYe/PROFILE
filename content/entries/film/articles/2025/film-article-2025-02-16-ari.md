@@ -1,5 +1,5 @@
 ---
-title: "The Absence of Masculinity"
+title: "Ari: The Absence of Masculinity"
 slug: film-article-2025-02-16-ari
 publicationDate: 2025-02-15
 excerpt: "The lights in the auditorium dim."

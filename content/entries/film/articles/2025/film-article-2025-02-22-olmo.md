@@ -1,5 +1,5 @@
 ---
-title: "Berlinale 2025: Another Duck Season from Eimbcke"
+title: "Olmo: Another Duck Season from Eimbcke"
 slug: film-article-2025-02-22-olmo
 publicationDate: 2025-02-16
 excerpt: "The opening fixed shots show cables above the city and tracks below, immediately recalling Eimbcke's debut *Duck Season*."

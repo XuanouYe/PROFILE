@@ -1,5 +1,5 @@
 ---
-title: "Three Funerals and a Wedding"
+title: "Living the Land: Three Funerals and a Wedding"
 slug: film-article-2025-02-16-living-the-land
 publicationDate: 2025-02-14
 excerpt: "Xu Chuang is a left-behind child whose parents have gone to work in the city; life in the countryside is intimately bound up with relatives and neighbours."

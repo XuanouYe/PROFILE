@@ -1,8 +1,8 @@
 ---
-title: "Berlinale 2025: My Pick for the Festival’s Best"
+title: "Kontinental '25: My Pick for the Festival's Best"
 slug: film-article-2025-02-21-kontinental-25
 publicationDate: 2025-02-19
-excerpt: "In *Kontinental ’25*, we see a rewriting of Rossellini's *Europe ’51*: the reversal of morality across two eras and the landscape of the contemporary post-socialist economy shared by Hungarian and Romanian immigrants produce a distant intertextual contrast."
+excerpt: "In Kontinental '25, we see a rewriting of Rossellini's Europe '51: the reversal of morality across two eras and the landscape of the contemporary post-socialist economy shared by Hungarian and Romanian immigrants produce a distant intertextual contrast."
 draft: false
 featured: false
 language: en
@@ -10,7 +10,7 @@ subject: film
 longform: true
 rating: null
 metadata:
-  Film: "Kontinental ’25"
+  Film: "Kontinental '25"
   Director: "Radu Jude"
   Year: 2025
 ---

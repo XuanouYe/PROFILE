@@ -1,5 +1,5 @@
 ---
-title: "Berlinale 2025: A Polanski Film"
+title: "Mother's Baby: A Polanski Film"
 slug: film-article-2025-02-21-mothers-baby
 publicationDate: 2025-02-18
 excerpt: "Both the title and poster pay homage to Roman Polanski's *Rosemary’s Baby*."
@@ -10,7 +10,7 @@ subject: film
 longform: true
 rating: 3
 metadata:
-  Film: "Mother’s Baby"
+  Film: "Mother's Baby"
   Director: "Johanna Moder"
   Year: 2025
 ---

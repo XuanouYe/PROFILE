@@ -1,5 +1,5 @@
 ---
-title: "A Little Too Ridiculous"
+title: "Girls on Wire: A Little Too Ridiculous"
 slug: film-article-2025-02-19-girls-on-wire
 publicationDate: 2025-02-17
 excerpt: "The interpolated passages point to the conditions in which evil has flourished in a rapidly developing society."

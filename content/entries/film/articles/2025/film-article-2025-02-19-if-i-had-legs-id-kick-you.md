@@ -1,5 +1,5 @@
 ---
-title: "Berlinale 2025: Do Not Expect Too Much from A24"
+title: "If I Had Legs I’d Kick You: Do Not Expect Too Much from A24"
 slug: film-article-2025-02-19-if-i-had-legs-id-kick-you
 publicationDate: 2025-02-17
 excerpt: "At the beginning of the century, American independent cinema saw the rise of mumblecore."

@@ -1,5 +1,5 @@
 ---
-title: "Berlinale 2025: Is Life Poetry or Cinema?"
+title: "What Does That Nature Say to You: Is Life Poetry or Cinema?"
 slug: film-article-2025-02-22-what-does-that-nature-say-to-you
 publicationDate: 2025-02-20
 excerpt: "What does nature say to us? At the temple, Donghwa speaks about how we experience the world with our bodies."
