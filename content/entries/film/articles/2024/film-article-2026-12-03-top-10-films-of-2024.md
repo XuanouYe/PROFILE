@@ -15,7 +15,7 @@ metadata: {}
 
 Ten films from my 2024 new-release selection, presented in reverse order. The selection follows the year of viewing and release circulation rather than strictly the year of production.
 
-## No. 10 — Trap
+## No. 10 · Trap
 
 M. Night Shyamalan · 2024
 
@@ -23,7 +23,7 @@ M. Night Shyamalan · 2024
 
 
 
-## No. 09 — Desert of Namibia
+## No. 9 · Desert of Namibia
 
 Yoko Yamanaka · 2024
 
@@ -31,7 +31,7 @@ Yoko Yamanaka · 2024
 
 
 
-## No. 08 — Castration Movie Anthology i. Traps
+## No. 8 · Castration Movie Anthology i. Traps
 
 Louise Weard · 2024
 
@@ -39,7 +39,7 @@ Louise Weard · 2024
 
 
 
-## No. 07 — Floating Clouds Obscure the Sun
+## No. 7 · Floating Clouds Obscure the Sun
 
 Shen Tao · 2024
 
@@ -47,7 +47,7 @@ Shen Tao · 2024
 
 
 
-## No. 06 — A Traveler's Needs
+## No. 6 · A Traveler's Needs
 
 Hong Sang-soo · 2024
 
@@ -63,7 +63,7 @@ Olga Chajdas · 2023
 
 
 
-## No. 04 — Fogo do Vento
+## No. 4 · Fogo do Vento
 
 Marta Mateus · 2024
 
@@ -71,7 +71,7 @@ Marta Mateus · 2024
 
 
 
-## No. 03 — Man in Black
+## No. 3 · Man in Black
 
 Wang Bing · 2023
 
@@ -79,7 +79,7 @@ Wang Bing · 2023
 
 
 
-## No. 02 — Volveréis
+## No. 2 · Volveréis
 
 Jonás Trueba · 2024
 
@@ -87,7 +87,7 @@ Jonás Trueba · 2024
 
 
 
-## No. 01 — By the Stream
+## No. 1 · By the Stream
 
 Hong Sang-soo · 2024
 

@@ -15,7 +15,7 @@ metadata: {}
 
 Ten films from my 2023 new-release selection, presented in reverse order. The selection follows the year of viewing and release circulation rather than strictly the year of production.
 
-## No. 10 — An Evening Song (for three voices)
+## No. 10 · An Evening Song (for three voices)
 
 Graham Swon · 2023
 
@@ -23,7 +23,7 @@ Graham Swon · 2023
 
 
 
-## No. 09 — Trenque Lauquen
+## No. 9 · Trenque Lauquen
 
 Laura Citarella · 2022
 
@@ -31,7 +31,7 @@ Laura Citarella · 2022
 
 
 
-## No. 08 — Onde Fica Esta Rua? ou Sem Antes Nem Depois
+## No. 8 · Onde Fica Esta Rua? ou Sem Antes Nem Depois
 
 João Pedro Rodrigues & João Rui Guerra da Mata · 2022
 
@@ -39,7 +39,7 @@ João Pedro Rodrigues & João Rui Guerra da Mata · 2022
 
 
 
-## No. 07 — Servando Magdamag
+## No. 7 · Servando Magdamag
 
 Lav Diaz · 2022
 
@@ -47,7 +47,7 @@ Lav Diaz · 2022
 
 
 
-## No. 06 — Babylon
+## No. 6 · Babylon
 
 Damien Chazelle · 2022
 
@@ -55,7 +55,7 @@ Damien Chazelle · 2022
 
 
 
-## No. 05 — Stonewalling
+## No. 5 · Stonewalling
 
 Huang Ji & Ryuji Otsuka · 2022
 
@@ -63,7 +63,7 @@ Huang Ji & Ryuji Otsuka · 2022
 
 
 
-## No. 04 — Barbie
+## No. 4 · Barbie
 
 Greta Gerwig · 2023
 
@@ -71,7 +71,7 @@ Greta Gerwig · 2023
 
 
 
-## No. 03 — Clementina
+## No. 3 · Clementina
 
 Agustín Mendilaharzu & Constanza Feldman · 2022
 
@@ -79,7 +79,7 @@ Agustín Mendilaharzu & Constanza Feldman · 2022
 
 
 
-## No. 02 — Ricorda ti che è un film comico
+## No. 2 · Ricorda ti che è un film comico
 
 César Vayssié · 2023
 
@@ -87,7 +87,7 @@ César Vayssié · 2023
 
 
 
-## No. 01 — Small, Slow but Steady
+## No. 1 · Small, Slow but Steady
 
 Shō Miyake · 2022
 
