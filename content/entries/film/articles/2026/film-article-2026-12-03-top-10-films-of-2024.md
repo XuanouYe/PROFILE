@@ -27,7 +27,7 @@ M. Night Shyamalan · 2024
 
 Yoko Yamanaka · 2024
 
-![Still from Desert of Namibia](<https://www.nippon.com/en/ncommon/contents/japan-topics/2688231/2688231.jpg> "[Image source](https://www.nippon.com/en/japan-topics/c030288/)")
+![Still from Desert of Namibia](</assets/annual-selection/2024-09.jpg> "[Image source](https://www.nippon.com/en/articles/-/13414)")
 
 ---
 

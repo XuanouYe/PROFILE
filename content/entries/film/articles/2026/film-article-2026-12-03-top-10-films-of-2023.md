@@ -59,7 +59,7 @@ Damien Chazelle · 2022
 
 Huang Ji & Ryuji Otsuka · 2022
 
-![Still from Stonewalling](<https://images.mubicdn.net/images/film/352269/cache-805846-1745500279/image-w1280.jpg> "[Image source](https://mubi.com/en/us/films/stonewalling)")
+![Still from Stonewalling](</assets/annual-selection/2023-05.jpg> "[Image source](https://www.filmlinc.org/films/stonewalling/)")
 
 ---
 
