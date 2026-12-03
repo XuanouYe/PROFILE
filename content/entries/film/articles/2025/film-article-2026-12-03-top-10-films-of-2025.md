@@ -56,7 +56,7 @@ Shō Miyake · 2025
 
 ![Still from Two Seasons, Two Strangers](</assets/annual-selection/2025-06.jpg> "[Image source](https://www.filmdienst.de/artikel/74693/locarno-film-festival-2025-rueckblick)")
 
-[长评链接]
+[A Stranger Miyake, A Stranger Film](/life/film-article-2025-10-30-notes-miyake-sho/)
 
 ## No. 5 · O Agente Secreto
 
@@ -80,7 +80,7 @@ Paul Thomas Anderson · 2025
 
 ![Still from One Battle After Another](<https://images.squarespace-cdn.com/content/v1/5702ab9d746fb9634796c9f9/20890bc2-74fb-4ff7-ae2e-b62f9950700f/rev-1-OBAA-DUS-250113-0059-8_High_Res_JPEG.jpeg> "[Image source](https://museemagazine.com/culture/2026/1/16/one-battle-after-another-2025-dir-paul-thomas-anderson)")
 
-[长评链接]
+[Tears for Cinema](/life/film-article-2025-10-17-tears-for-cinema/)
 
 ## No. 2 · Kontinental '25
 
@@ -88,7 +88,7 @@ Radu Jude · 2025
 
 ![Still from Kontinental '25](<https://www.irishtimes.com/resizer/v2/NIWEGZHP75GOFGQ5DQRYBVJBXA.jpg?auth=8c9fe879d62ca4a717c50df1ee79ce24ebab47ca64a3bf20b6f91aa880d70027&height=881&smart=true&width=1600> "[Image source](https://www.irishtimes.com/culture/film/review/2025/10/31/kontinental-25-review-five-stars-for-this-dark-comedy-of-ethical-heft-and-barbed-wit/)")
 
-[长评链接]
+[Kontinental '25: My Pick for the Festival's Best](/life/film-article-2025-02-21-kontinental-25/)
 
 ## No. 1 · כן (Yes)
 
@@ -96,4 +96,4 @@ Nadav Lapid · 2025
 
 ![Still from כן (Yes)](<https://img.lemde.fr/2025/05/20/0/0/2560/1073/2301/0/75/0/8e16a45_sirius-fs-upload-1-y5gs7k5uab6x-1747756017127-yes-5-scaled.jpg> "[Image source](https://www.lemonde.fr/culture/article/2025/05/22/cannes-2025-yes-le-nouvel-adieu-de-nadav-lapid-a-israel_6607712_3246.html)")
 
-[长评链接]
+[Notes: Synonyms](/life/film-article-2025-10-31-notes-synonyms/)
