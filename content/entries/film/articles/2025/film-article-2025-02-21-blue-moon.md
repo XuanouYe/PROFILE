@@ -2,7 +2,7 @@
 title: "Blue Moon: Linklater's Indoor Drama"
 slug: film-article-2025-02-21-blue-moon
 publicationDate: 2025-02-18
-excerpt: "Blue Moon* and Nouvelle Vague, the new films by the director of the Before trilogy, are surely essential viewing for cinephiles this year."
+excerpt: "Blue Moon and Nouvelle Vague, the new films by the director of the Before trilogy, are surely essential viewing for cinephiles this year."
 draft: false
 featured: false
 language: en

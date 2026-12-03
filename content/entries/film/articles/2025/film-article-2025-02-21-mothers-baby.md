@@ -2,7 +2,7 @@
 title: "Mother's Baby: A Polanski Film"
 slug: film-article-2025-02-21-mothers-baby
 publicationDate: 2025-02-18
-excerpt: "Both the title and poster pay homage to Roman Polanski's *Rosemary’s Baby*."
+excerpt: "Both the title and poster pay homage to Roman Polanski's Rosemary’s Baby."
 draft: false
 featured: false
 language: en
