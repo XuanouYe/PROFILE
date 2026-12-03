@@ -51,7 +51,7 @@ David Cronenberg · 2024
 
 Shō Miyake · 2025
 
-![Still from Two Seasons, Two Strangers](<https://asianmoviepulse.com/wp-content/uploads/2025/08/Still2_Two-Seasons-Two-Strangers_Locarno-scaled.jpg> "[Image source](https://asianmoviepulse.com/2025/08/two-seasons-two-strangers-2025-by-sho-miyake-film-review/)")
+![Still from Two Seasons, Two Strangers](<https://img.lemde.fr/2025/08/16/0/0/3840/2160/2301/0/75/2502e6d_upload-1-ulxbvlqad6wh-tabi-to-hibi-6-copyright-2025-two-seasons-two-strangers-production-committee.jpg> "[Image source](https://www.lemonde.fr/culture/article/2025/08/16/au-festival-du-film-de-locarno-two-strangers-two-seasons-du-japonais-sho-miyake-remporte-le-leopard-d-or_6630553_3246.html)")
 
 ---
 

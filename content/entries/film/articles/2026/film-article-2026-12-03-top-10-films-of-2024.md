@@ -27,7 +27,7 @@ M. Night Shyamalan · 2024
 
 Yoko Yamanaka · 2024
 
-![Still from Desert of Namibia](<https://www.cinemaclock.com/images/580x326/82/desert-of-namibia-event6742.jpg> "[Image source](https://www.cinemaclock.com/movies/desert-of-namibia-2024)")
+![Still from Desert of Namibia](<https://www.nippon.com/en/ncommon/contents/japan-topics/2688231/2688231.jpg> "[Image source](https://www.nippon.com/en/japan-topics/c030288/)")
 
 ---
 

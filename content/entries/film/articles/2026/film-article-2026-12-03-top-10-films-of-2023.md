@@ -35,7 +35,7 @@ Laura Citarella · 2022
 
 João Pedro Rodrigues & João Rui Guerra da Mata · 2022
 
-![Still from Onde Fica Esta Rua? ou Sem Antes Nem Depois](<https://pics.filmaffinity.com/Onde_fica_esta_rua_ou_Sem_antes_nem_depois-484773193-large.jpg> "[Image source](https://www.filmaffinity.com/us/movieimage.php?imageId=484773193)")
+![Still from Onde Fica Esta Rua? ou Sem Antes Nem Depois](<https://app.dokufest.com/assets/uploads/resampled/e70965ff9e6e0887348a01b4957e5421.jpg> "[Image source](https://dokufest.com/en/festival/2023/film/where-is-this-street-or-with-no-before-and-after)")
 
 ---
 
@@ -59,7 +59,7 @@ Damien Chazelle · 2022
 
 Huang Ji & Ryuji Otsuka · 2022
 
-![Still from Stonewalling](<https://ca-times.brightspotcdn.com/dims4/default/d37a521/2147483647/strip/true/crop/1024x576%2B0%2B0/resize/1200x675%21/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2F61%2F70%2F6ece63c344ec8d0eb010caa968d2%2Fstonewalling-still1-1024x576.jpeg> "[Image source](https://www.latimes.com/entertainment-arts/movies/story/2023-03-31/stonewalling-review)")
+![Still from Stonewalling](<https://images.mubicdn.net/images/film/352269/cache-805846-1745500279/image-w1280.jpg> "[Image source](https://mubi.com/en/us/films/stonewalling)")
 
 ---
 
