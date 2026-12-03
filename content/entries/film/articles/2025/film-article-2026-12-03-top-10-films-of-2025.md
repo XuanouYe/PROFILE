@@ -15,7 +15,7 @@ metadata: {}
 
 Ten films from my 2025 new-release selection, presented in reverse order. The selection follows the year of viewing and release circulation rather than strictly the year of production.
 
-## No. 10 — Tardes de soledad
+## No. 10 · Tardes de soledad
 
 Albert Serra · 2024
 
@@ -23,7 +23,7 @@ Albert Serra · 2024
 
 
 
-## No. 09 — Miroirs No. 3
+## No. 9 · Miroirs No. 3
 
 Christian Petzold · 2025
 
@@ -31,7 +31,7 @@ Christian Petzold · 2025
 
 
 
-## No. 08 — My Undesirable Friends: Part I — Last Air in Moscow
+## No. 8 · My Undesirable Friends: Part I - Last Air in Moscow
 
 Julia Loktev · 2024
 
@@ -39,7 +39,7 @@ Julia Loktev · 2024
 
 
 
-## No. 07 — The Shrouds
+## No. 7 · The Shrouds
 
 David Cronenberg · 2024
 
@@ -47,7 +47,7 @@ David Cronenberg · 2024
 
 
 
-## No. 06 — Two Seasons, Two Strangers
+## No. 6 · Two Seasons, Two Strangers
 
 Shō Miyake · 2025
 
@@ -55,7 +55,7 @@ Shō Miyake · 2025
 
 
 
-## No. 05 — O Agente Secreto
+## No. 5 · O Agente Secreto
 
 Kleber Mendonça Filho · 2025
 
@@ -63,7 +63,7 @@ Kleber Mendonça Filho · 2025
 
 
 
-## No. 04 — Dry Leaf
+## No. 4 · Dry Leaf
 
 Aleksandre Koberidze · 2025
 
@@ -71,7 +71,7 @@ Aleksandre Koberidze · 2025
 
 
 
-## No. 03 — One Battle After Another
+## No. 3 · One Battle After Another
 
 Paul Thomas Anderson · 2025
 
@@ -79,7 +79,7 @@ Paul Thomas Anderson · 2025
 
 
 
-## No. 02 — Kontinental '25
+## No. 2 · Kontinental '25
 
 Radu Jude · 2025
 
@@ -87,7 +87,7 @@ Radu Jude · 2025
 
 
 
-## No. 01 — כן (Yes)
+## No. 1 · כן (Yes)
 
 Nadav Lapid · 2025
 
