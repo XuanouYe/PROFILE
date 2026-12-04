@@ -97,3 +97,18 @@ Hong Sang-soo · 2024
 ![Still from By the Stream](<https://n.sinaimg.cn/sinakd20240710ac/0/w1024h576/20240710/9619-d91cc9a8376da03b50f714fc164bd06a.jpg> "[Image source](https://k.sina.com.cn/article_2267293105_872425b1040012n6s.html)")
 
 The film's miniature structures take on a concentrated form. Change has already occurred in the interval between one dining table and the next. We circulate with the characters, listening to stories and to questions and answers that negate certain words. Through the sky framed by bandages, we glimpse things from the past that are difficult to speak of. This is sometimes perplexing, but it always sustains the film's ambiguous orientation. Min-hoo's contrasting attitudes towards Kwon Hae-hyo and Ha Seong-guk are particularly subtle, interwoven with many intriguing emotional shifts. “By the stream — finding Jeonim — nothing” once again untangles those obstructions to vision, opening up a wider space.
+
+## Special Mentions
+
+Beyond the ten films selected above, these are ten other films from the year that left a lasting impression and deserve a special mention.
+
+- *Pianoforte* — Jakub Piątek · 2023
+- *一部未完成的电影 (An Unfinished Film)* — Lou Ye · 2024
+- *L’Empire (The Empire)* — Bruno Dumont · 2024
+- *All We Imagine as Light* — Payal Kapadia · 2024
+- *La Bête (The Beast)* — Bertrand Bonello · 2023
+- *Grand Tour* — Miguel Gomes · 2024
+- *Janet Planet* — Annie Baker · 2023
+- *Hors du temps (Suspended Time)* — Olivier Assayas · 2024
+- *Phantosmia* — Lav Diaz · 2024
+- *青春：苦 (Youth (Hard Times))* — Wang Bing · 2024

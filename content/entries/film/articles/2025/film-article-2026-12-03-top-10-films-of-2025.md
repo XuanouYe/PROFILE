@@ -97,3 +97,18 @@ Nadav Lapid · 2025
 ![Still from כן (Yes)](<https://img.lemde.fr/2025/05/20/0/0/2560/1073/2301/0/75/0/8e16a45_sirius-fs-upload-1-y5gs7k5uab6x-1747756017127-yes-5-scaled.jpg> "[Image source](https://www.lemonde.fr/culture/article/2025/05/22/cannes-2025-yes-le-nouvel-adieu-de-nadav-lapid-a-israel_6607712_3246.html)")
 
 [Notes: Synonyms](/life/film-article-2025-10-31-notes-synonyms/)
+
+## Special Mentions
+
+Beyond the ten films selected above, these are ten other films from the year that left a lasting impression and deserve a special mention.
+
+- ***Aimer perdre (Heads or Fails)*** by *Harpo Guit* and *Lenny Guit* · 2024
+- ***O Riso e a Faca (I Only Rest in the Storm)*** by *Pedro Pinho* · 2025
+- ***Testa o croce? (Heads or Tails?)*** by *Alessio Rigo de Righi* and *Matteo Zoppis* · 2025
+- ***Sept promenades avec Mark Brown (7 Walks with Mark Brown)*** by *Pierre Creton* and *Vincent Barré* · 2024
+- ***그 자연이 네게 뭐라고 하니 (What Does That Nature Say to You)*** by *Hong Sang-soo* · 2025
+- *Ariel* by *Lois Patiño* · 2025
+- ***The Phoenician Scheme*** by *Wes Anderson* · 2025
+- ***Deux pianos (Two Pianos)*** by *Arnaud Desplechin* · 2025
+- ***Castration Movie Anthology ii. The Best of Both Worlds*** by *Louise Weard* · 2025
+- ***L’Aventura*** by *Sophie Letourneur* · 2025

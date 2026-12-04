@@ -95,3 +95,18 @@ The body becomes a performative installation. As the identities of the artists g
 Shō Miyake · 2022
 
 ![Still from Small, Slow but Steady](<https://www.filmfestival.be/volumes/fiona/_800x800_crop_center-center_82_none/bb8ab0a5-29e0-41b3-a136-93907fa2ebce.jpg?v=1767969126> "[Image source](https://www.filmfestival.be/en/film/small-slow-but-steady)")
+
+## Special Mentions
+
+Beyond the ten films selected above, these are ten other films from the year that left a lasting impression and deserve a special mention.
+
+- *Chronique d’une liaison passagère (Diary of a Fleeting Affair)* — Emmanuel Mouret · 2022
+- *这个女人 (This Woman)* — Alan Zhang · 2023
+- *Showing Up* — Kelly Reichardt · 2022
+- *Anatomie d’une chute (Anatomy of a Fall)* — Justine Triet · 2023
+- *Le Gang des bois du Temple (The Temple Woods Gang)* — Rabah Ameur-Zaïmeche · 2022
+- *La edad media (The Middle Ages)* — Luciana Acuña and Alejo Moguillansky · 2022
+- *Kapag wala nang mga alon (When the Waves Are Gone)* — Lav Diaz · 2022
+- *Il sol dell’avvenire (A Brighter Tomorrow)* — Nanni Moretti · 2023
+- *Tótem (Totem)* — Lila Avilés · 2023
+- *青春：春 (Youth (Spring))* — Wang Bing · 2023
