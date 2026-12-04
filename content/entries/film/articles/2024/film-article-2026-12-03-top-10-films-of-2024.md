@@ -102,13 +102,13 @@ The film's miniature structures take on a concentrated form. Change has already 
 
 Beyond the ten films selected above, these are ten other films from the year that left a lasting impression and deserve a special mention.
 
-- *Pianoforte* — Jakub Piątek · 2023
-- *一部未完成的电影 (An Unfinished Film)* — Lou Ye · 2024
-- *L’Empire (The Empire)* — Bruno Dumont · 2024
-- *All We Imagine as Light* — Payal Kapadia · 2024
-- *La Bête (The Beast)* — Bertrand Bonello · 2023
-- *Grand Tour* — Miguel Gomes · 2024
-- *Janet Planet* — Annie Baker · 2023
-- *Hors du temps (Suspended Time)* by Olivier Assayas · 2024
-- *Phantosmia* by Lav Diaz · 2024
-- *青春：苦 (Youth (Hard Times))* by Wang Bing · 2024
+- ***Pianoforte*** by Jakub Piątek · 2023
+- ***An Unfinished Film*** by Lou Ye · 2024
+- ***L’Empire (The Empire)*** by Bruno Dumont · 2024
+- ***All We Imagine as Light*** by Payal Kapadia · 2024
+- ***La Bête (The Beast)*** by Bertrand Bonello · 2023
+- ***Grand Tour*** by Miguel Gomes · 2024
+- ***Janet Planet*** by Annie Baker · 2023
+- ***Hors du temps (Suspended Time)*** by Olivier Assayas · 2024
+- ***Phantosmia*** by Lav Diaz · 2024
+- ***Youth - Hard Times*** by Wang Bing · 2024
