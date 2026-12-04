@@ -111,4 +111,4 @@ Beyond the ten films selected above, these are ten other films from the year tha
 - *Janet Planet* — Annie Baker · 2023
 - *Hors du temps (Suspended Time)* — Olivier Assayas · 2024
 - *Phantosmia* — Lav Diaz · 2024
-- *青春：苦 (Youth (Hard Times))* — Wang Bing · 2024
+- *青春：苦 (Youth (Hard Times))* by Wang Bing · 2024
