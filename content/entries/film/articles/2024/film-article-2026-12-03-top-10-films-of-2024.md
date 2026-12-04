@@ -109,6 +109,6 @@ Beyond the ten films selected above, these are ten other films from the year tha
 - *La Bête (The Beast)* — Bertrand Bonello · 2023
 - *Grand Tour* — Miguel Gomes · 2024
 - *Janet Planet* — Annie Baker · 2023
-- *Hors du temps (Suspended Time)* — Olivier Assayas · 2024
-- *Phantosmia* — Lav Diaz · 2024
+- *Hors du temps (Suspended Time)* by Olivier Assayas · 2024
+- *Phantosmia* by Lav Diaz · 2024
 - *青春：苦 (Youth (Hard Times))* by Wang Bing · 2024
