@@ -106,7 +106,7 @@ Beyond the ten films selected above, these are ten other films from the year tha
 - **O Riso e a Faca (I Only Rest in the Storm)** by *Pedro Pinho* · 2025
 - **Testa o croce? (Heads or Tails?)** by *Alessio Rigo de Righi* and *Matteo Zoppis* · 2025
 - **Sept promenades avec Mark Brown (7 Walks with Mark Brown)** by *Pierre Creton* and *Vincent Barré* · 2024
-- **그 자연이 네게 뭐라고 하니 (What Does That Nature Say to You?)** by *Hong Sang-soo* · 2025
+- **What Does That Nature Say to You?)** by *Hong Sang-soo* · 2025
 - **Ariel** by *Lois Patiño* · 2025
 - **The Phoenician Scheme** by *Wes Anderson* · 2025
 - **Deux pianos (Two Pianos)** by *Arnaud Desplechin* · 2025
