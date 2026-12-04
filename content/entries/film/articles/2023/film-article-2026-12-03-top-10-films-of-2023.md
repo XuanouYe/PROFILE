@@ -98,15 +98,15 @@ Shō Miyake · 2022
 
 ## Special Mentions
 
-Beyond the ten films selected above, these are ten other films from the year that left a lasting impression and deserve a special mention.
+Beyond the ten films selected above, these are other films from the year that left a lasting impression and deserve a special mention.
 
-- **Chronique d’une liaison passagère (Diary of a Fleeting Affair)** by *Emmanuel Mouret* · 2022
-- **This Woman** by *Alan Zhang* · 2023
-- **Showing Up** by *Kelly Reichardt* · 2022
-- **Anatomie d’une chute (Anatomy of a Fall)** by *Justine Triet* · 2023
-- **Le Gang des bois du Temple (The Temple Woods Gang)** by *Rabah Ameur-Zaïmeche* · 2022
-- **La edad media (The Middle Ages)** by *Luciana Acuña and Alejo Moguillansky* · 2022
-- **Kapag wala nang mga alon (When the Waves Are Gone)** by *Lav Diaz* · 2022
-- **Il sol dell’avvenire (A Brighter Tomorrow)** by *Nanni Moretti* · 2023
-- **Tótem (Totem)** by *Lila Avilés* · 2023
-- **Youth - Spring** by *Wang Bing* · 2023
+**Chronique d’une liaison passagère (Diary of a Fleeting Affair)** by *Emmanuel Mouret* · 2022
+**This Woman** by *Alan Zhang* · 2023
+**Showing Up** by *Kelly Reichardt* · 2022
+**Anatomie d’une chute (Anatomy of a Fall)** by *Justine Triet* · 2023
+**Le Gang des bois du Temple (The Temple Woods Gang)** by *Rabah Ameur-Zaïmeche* · 2022
+**La edad media (The Middle Ages)** by *Luciana Acuña and Alejo Moguillansky* · 2022
+**Kapag wala nang mga alon (When the Waves Are Gone)** by *Lav Diaz* · 2022
+**Il sol dell’avvenire (A Brighter Tomorrow)** by *Nanni Moretti* · 2023
+**Tótem (Totem)** by *Lila Avilés* · 2023
+**Youth - Spring** by *Wang Bing* · 2023
