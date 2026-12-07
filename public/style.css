@@ -258,7 +258,7 @@ h1:lang(zh), h2:lang(zh), h3:lang(zh) { letter-spacing: 0; }
   background: var(--wash);
 }
 
-.annual-film-card > img:is([src$="/2023-01.jpg"], [src$="/2024-02.jpg"]) {
+.annual-film-card > img:is([src$="/2023-01.png"], [src$="/2024-02.jpg"]) {
   object-position: center top;
 }
 
@@ -266,15 +266,15 @@ h1:lang(zh), h2:lang(zh), h3:lang(zh) { letter-spacing: 0; }
   object-position: center 17%;
 }
 
-.annual-film-card > img[src$="/2025-06.jpg"] {
+.annual-film-card > img[src$="/2025-06.png"] {
   object-position: center 27%;
 }
 
-.annual-film-card > img[src$="/2025-01.jpg"] {
+.annual-film-card > img[src$="/2025-01.png"] {
   object-position: 43% center;
 }
 
-.annual-film-card > img[src$="/2025-09.jpg"] {
+.annual-film-card > img[src$="/2025-09.png"] {
   object-position: 30% center;
 }
 
