@@ -246,3 +246,64 @@ h1:lang(zh), h2:lang(zh), h3:lang(zh) { letter-spacing: 0; }
   background: #1d3034;
   color: white;
 }
+
+.prose .annual-film-card {
+  margin: 2.45em 0 1.15em;
+}
+
+.annual-film-card > img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  background: var(--wash);
+}
+
+.annual-film-card > img:is([src$="/2023-01.jpg"], [src$="/2024-02.jpg"]) {
+  object-position: center top;
+}
+
+.annual-film-card > img[src$="/2024-04.jpg"] {
+  object-position: center 17%;
+}
+
+.annual-film-card > img[src$="/2025-06.jpg"] {
+  object-position: center 27%;
+}
+
+.annual-film-card > img[src$="/2025-01.jpg"] {
+  object-position: 43% center;
+}
+
+.annual-film-card > img[src$="/2025-09.jpg"] {
+  object-position: 30% center;
+}
+
+.prose .annual-film-card figcaption {
+  margin-top: 13px;
+}
+
+.prose .annual-film-card h2 {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) max-content;
+  align-items: baseline;
+  gap: 12px;
+  margin: 0 0 6px;
+  color: var(--ink);
+  font-size: clamp(24px, 3.3vw, 33px);
+  line-height: 1.15;
+}
+
+.annual-film-rank {
+  grid-area: 1 / 2;
+  color: var(--muted);
+  font: 400 12px/1.5 var(--sans);
+  letter-spacing: normal;
+  white-space: nowrap;
+}
+
+.annual-film-credits {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  font: 400 14px/1.45 var(--sans);
+}

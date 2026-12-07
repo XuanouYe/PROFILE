@@ -78,7 +78,7 @@ Looking anew at movement through pixels, and then discovering movement itself. E
 
 Paul Thomas Anderson · 2025
 
-![Still from One Battle After Another](/assets/annual-selection/2025-03.webp)
+![Still from One Battle After Another](/assets/annual-selection/2025-03.jpg)
 
 [Tears for Cinema](/life/film-article-2025-10-17-tears-for-cinema/)
 

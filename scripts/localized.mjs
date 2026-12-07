@@ -11,6 +11,7 @@ export function subjectLink(subject, url) {
 // The interface is English; language attributes describe the writing itself.
 const view = entry => entry.english || entry;
 const contentLanguage = entry => entry.english ? 'en' : entry.language || 'en';
+const rankedFilm = /^## (No\. \d{1,2}) [·—] ([^\n]+)\n\n([^\n]+) · (\d{4})\n\n(!\[[^\n]+\]\(\/assets\/annual-selection\/\d{4}-\d{2}\.(?:jpe?g|png|webp)\))(?=\n|$)\n*/;
 export function articleIndex(entries,lang,url) {
   const articles=entries.filter(e=>e.longform);
   return `<section class="page-intro article-index-intro"><div><h1>Articles</h1><p>Writing on film, music, and opera.</p></div></section>
@@ -23,6 +24,34 @@ export function localizedEntry(entry,lang,entries,url) {
   const notes=new Map(), references=new Map();
   const source=content.body.replace(/^\[\^(\d+)\]:[ \t]+(.+)$/gm,(_,id,text)=>{notes.set(id,text);return '';});
   const markdown=new Marked();
+  const imageTag=token=>{
+    const href=token.href.startsWith('public/assets/')?'/'+token.href.slice('public/'.length):token.href;
+    const src=href.startsWith('/')&&!href.startsWith('//')?url(href):href;
+    return `<img src="${esc(src)}" alt="${esc(token.text.replace(/\[\^\d+\]/g,''))}" loading="lazy" decoding="async">`;
+  };
+  if(entry.subject==='film' && entry.coverageYear){
+    markdown.use({extensions:[{
+      name:'annualFilmCard',
+      level:'block',
+      tokenizer(src){
+        const match=rankedFilm.exec(src);
+        if(!match) return;
+        const [raw,rank,title,director,year,imageSource]=match;
+        const [image]=this.lexer.inlineTokens(imageSource);
+        if(image?.type!=='image') return;
+        return {type:'annualFilmCard',raw,rank,title:this.lexer.inlineTokens(title),director,year,image};
+      },
+      renderer(token){
+        return `<figure class="annual-film-card">
+          ${imageTag(token.image)}
+          <figcaption>
+            <h2><span class="annual-film-rank">${esc(token.rank)}</span> <span>${this.parser.parseInline(token.title)}</span></h2>
+            <div class="annual-film-credits"><span>${esc(token.director)}</span><time datetime="${token.year}">${token.year}</time></div>
+          </figcaption>
+        </figure>\n`;
+      }
+    }]});
+  }
   markdown.use({extensions:[{
     name:'footnote',level:'inline',
     start:src=>src.indexOf('[^'),
@@ -35,7 +64,7 @@ export function localizedEntry(entry,lang,entries,url) {
   }]});
   const renderer=new marked.Renderer();
   renderer.link=function(token){const href=token.href.startsWith('/')&&!token.href.startsWith('//')?url(token.href):token.href;return `<a href="${esc(href)}">${this.parser.parseInline(token.tokens)}</a>`;};
-  renderer.image=function(token){const imageHref=token.href.startsWith('public/assets/')?'/'+token.href.slice('public/'.length):token.href;const src=imageHref.startsWith('/')&&!imageHref.startsWith('//')?url(imageHref):imageHref;return `<figure><img src="${esc(src)}" alt="${esc(token.text.replace(/\[\^\d+\]/g,''))}" loading="lazy" decoding="async">${token.title?`<figcaption>${markdown.parseInline(esc(token.title))}</figcaption>`:''}</figure>`;};
+  renderer.image=function(token){return `<figure>${imageTag(token)}${token.title?`<figcaption>${markdown.parseInline(esc(token.title))}</figcaption>`:''}</figure>`;};
   markdown.use({renderer});
   let body=markdown.parse(source);
   if(references.size){
