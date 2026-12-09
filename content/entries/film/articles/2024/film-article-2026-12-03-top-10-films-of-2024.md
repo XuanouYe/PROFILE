@@ -58,7 +58,7 @@ Hong Sang-soo · 2024
 
 The passages repeat cautiously, and language slowly ferments. The awkwardness is almost rigid; the situations themselves have become effortlessly funny.
 
-## No. 05 — Imago
+## No. 05 · Imago
 
 Olga Chajdas · 2023
 

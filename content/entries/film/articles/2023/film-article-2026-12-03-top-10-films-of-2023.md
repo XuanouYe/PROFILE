@@ -28,10 +28,9 @@ The intertwining of voices is designed in concert with the images. Ambient sound
 
 
 
-
 ![Still from Onde Fica Esta Rua? ou Sem Antes Nem Depois](/assets/annual-selection/2023-08.png)
 
-Like *Pictures of Ghosts*, the film presents space through images and memory. I prefer Rodrigues's approach: the camera's gaze becomes our principal mode of looking, without any predetermined direction. The settings of the earlier story coexist spatially with everything happening in the present (Julio's embarrassment at being unable to operate the city's iron gates finds its counterpart in the awkward gesture of opening a door with one's elbow as a pandemic precaution). The intertextual references and the observation of urban space address, on two distinct levels, the semantic emptiness of “urbanisation”. Between medium shots, medium close-ups and close-ups, the camera tracks laterally, occasionally recreating perspectives from *The Green Years*. Some of that film's decidedly startling shots and camera positions become unexpectedly beautiful without a trace of irony. Perhaps the decision to recast its theme, originally played on an unpleasant-sounding plucked instrument, for strings and voices follows the same logic.
+Like *Pictures of Ghosts*, the film presents space through images and memory. I prefer Rodrigues's approach: the camera's gaze becomes our principal mode of looking, without any predetermined direction. The settings of the earlier story coexist spatially with everything happening in the present (Julio's embarrassment at being unable to operate the city's iron gates finds its counterpart in the awkward gesture of opening a door with one's elbow as a pandemic precaution). The intertextual references and the observation of urban space address, on two distinct levels, the semantic emptiness of "urbanisation". Between medium shots, medium close-ups and close-ups, the camera tracks laterally, occasionally recreating perspectives from *The Green Years*. Some of that film's decidedly startling shots and camera positions become unexpectedly beautiful without a trace of irony. Perhaps the decision to recast its theme, originally played on an unpleasant-sounding plucked instrument, for strings and voices follows the same logic.
 
 
 ![Still from Servando Magdamag](/assets/annual-selection/2023-07.png)
