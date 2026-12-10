@@ -13,6 +13,7 @@ rating: null
 related:
   - film-article-2026-12-03-top-10-films-of-2024
   - film-article-2026-12-03-top-10-films-of-2025
+  - film-article-2026-12-10-top-10-films-of-2026
 metadata: {}
 ---
 
