@@ -80,7 +80,7 @@ Wang Bing · 2023
 
 ![Still from Man in Black](/assets/annual-selection/2024-03.png)
 
-With the body negated, theatre and cinema together construct a space of being watched. Consciousness, laid utterly bare, gives form to the many postures of fear in Lin's personal history. Neither the prisoner's words nor his symphony can be presented in full; the body in the music seems compressed into a mere sign, and amid the fragments of speech and gesture, all expression is held in suspension. Silence on the screen stretches into a fissure through which something slowly seeps. The audience in the theatre is enveloped in this fissure too, unable to tell whether they are gazing at the others Lin speaks of or peering into their own wounds.
+With the body negated, theatre and cinema together construct a space of being watched. Consciousness, laid utterly bare, gives form to the many postures of fear in Wang's personal history. Neither the prisoner's words nor his symphony can be presented in full; the body in the music seems compressed into a mere sign, and amid the fragments of speech and gesture, all expression is held in suspension. Silence on the screen stretches into a fissure through which something slowly seeps. The audience in the theatre is enveloped in this fissure too, unable to tell whether they are gazing at the others Wang speaks of or peering into their own wounds.
 
 ## No. 2 · Volveréis
 
