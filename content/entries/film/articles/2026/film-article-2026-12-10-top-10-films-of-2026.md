@@ -71,4 +71,15 @@ There is no clear trajectory of moral decline. Instead, trivial actions piece to
 
 ## Special Mentions
 
-<!-- Special mentions -->
+Beyond the ten films selected above, these are other films from the year that left a lasting impression and deserve a special mention.
+
+**La Gradiva** by *Marine Atlan* · 2026
+**Junkies of Dreaming – Mahler 3 Currentzis** by *Jan Schmidt-Garre* · 2026
+**Teenage Sex and Death at Camp Miasma** by *Jane Schoenbrun* · 2026
+**The Wizard of the Kremlin** by *Olivier Assayas* · 2025
+**Makikiraan Po (Let Us Through, Dear Ancestors)** by *Lav Diaz* · 2026
+**La Libertad Doble (Double Freedom)** by *Lisandro Alonso* · 2026
+**A Vida Luminosa (The Luminous Life)** by *João Rosas* · 2025
+**Resident Evil** by *Zach Cregger* · 2026
+**Seis meses en el edificio rosa con azul (Six Months in the Pink and Blue Building)** by *Bruno Santamaría Razo* · 2026
+**Carmen l’oiseau rebelle** by *Sébastien Laudenbach* · 2026
