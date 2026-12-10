@@ -8,6 +8,12 @@ import {matches} from '../public/archive-core.js';
 
 const entry={title:'中文标题',slug:'chinese-article',excerpt:'中文摘要',publicationDate:'2025-10-31',longform:true,subject:'film',language:'zh-CN',draft:false,body:'这是中文正文。',english:null};
 const url=p=>'/PROFILE'+p;
+test('relative article file links resolve to published pages under the site base path',()=>{
+  const review={...entry,slug:'film-article-2026-05-27-soudain-the-impossible'};
+  const selection={...entry,body:`[Full review](${review.slug}.md)`};
+  const html=localizedEntry(selection,'en',[selection,review],url);
+  assert.match(html,/<a href="\/PROFILE\/life\/film-article-2026-05-27-soudain-the-impossible\/">Full review<\/a>/);
+});
 test('footnotes link body and caption references to formatted endnotes with return links',()=>{
   const noted={...entry,body:'Text[^4], repeated[^4].\n\n![A view[^5]](/assets/view.png "A caption[^5].")\n\n[^4]: A note with *emphasis* and [a source](https://example.com).\n\n[^5]: A caption note.'};
   const html=localizedEntry(noted,'en',[noted],url);

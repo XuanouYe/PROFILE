@@ -63,7 +63,12 @@ export function localizedEntry(entry,lang,entries,url) {
     }
   }]});
   const renderer=new marked.Renderer();
-  renderer.link=function(token){const href=token.href.startsWith('/')&&!token.href.startsWith('//')?url(token.href):token.href;return `<a href="${esc(href)}">${this.parser.parseInline(token.tokens)}</a>`;};
+  renderer.link=function(token){
+    const noteLink=/^(?:\.\/)?([a-z0-9]+(?:-[a-z0-9]+)*)\.md([?#].*)?$/.exec(token.href);
+    const target=noteLink && entries.find(e=>e.slug===noteLink[1]);
+    const href=target?url(`/life/${target.slug}/`)+(noteLink[2]||''):token.href.startsWith('/')&&!token.href.startsWith('//')?url(token.href):token.href;
+    return `<a href="${esc(href)}">${this.parser.parseInline(token.tokens)}</a>`;
+  };
   renderer.image=function(token){return `<figure>${imageTag(token)}${token.title?`<figcaption>${markdown.parseInline(esc(token.title))}</figcaption>`:''}</figure>`;};
   markdown.use({renderer});
   let body=markdown.parse(source);

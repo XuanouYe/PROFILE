@@ -67,7 +67,7 @@ There is no clear trajectory of moral decline. Instead, trivial actions piece to
 
 ![Still from Soudain](/assets/annual-selection/2026-01.png)
 
-[Can the Impossible Become Possible?](/life/film-article-2026-05-27-soudain-the-impossible/)
+[Can the Impossible Become Possible?](film-article-2026-05-27-soudain-the-impossible.md)
 
 ## Special Mentions
 
