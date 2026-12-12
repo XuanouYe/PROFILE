@@ -85,9 +85,15 @@ h1::after {
   color: var(--muted);
   font-size: clamp(1rem, 1.31vw, 1.16rem);
 }
+<<<<<<< HEAD
 .prototype a { display: block }
 .prototype img { width: min(100%, 24rem); margin-inline: auto }
 .caption { justify-content: center; margin-top: 1rem; font-size: .72rem; color: inherit }
+=======
+.specimen-link { display: block }
+.caption { justify-content: center; gap: .8rem; font-size: .72rem; color: inherit }
+.fig-no { color: var(--rust) }
+>>>>>>> origin/main
 .work-index {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -147,9 +153,12 @@ h3, h4 { font-size: clamp(1.36rem, 2vw, 1.85rem); line-height: 1.22; font-weight
 .entry, .education-list li { scroll-margin-block: 3rem }
 .entry > * + *, .education-list p { margin-top: .85rem }
 .entry > p:not([class]), .education-list p:not([class]) { font-size: 1.07rem; max-width: 64ch; color: #363b40 }
+<<<<<<< HEAD
 .cam-view { margin: 1.4rem 0 1rem }
 .cam-view a { display: block; border: 1px solid var(--line); cursor: zoom-in }
 .cam-view figcaption { margin-top: .55rem; font-size: .9rem; color: var(--muted) }
+=======
+>>>>>>> origin/main
 .entry + *, .education-list li + li { margin-top: 2.5rem; border-top: 1px solid var(--line); padding-top: 2.5rem }
 .entry-links { display: flex; flex-wrap: wrap; gap: .45rem 1.7rem; margin-top: 1.35rem }
 .entry-links a { text-decoration: underline; text-underline-offset: .26em; text-decoration-color: #b6b9b9; font-size: .94rem }
@@ -184,7 +193,11 @@ details p { margin-top: .8rem; border-left: 2px solid var(--accent); padding-lef
   h1 { font-size: clamp(3rem, 13.8vw, 5.4rem) }
   .role { font-size: clamp(1.4rem, 6.1vw, 1.95rem) }
   .intro-copy { margin-top: 1rem; max-width: 33em }
+<<<<<<< HEAD
   .prototype { margin: 1.6rem auto 0; width: min(100%, 21rem) }
+=======
+  .specimen { margin: 1.6rem auto 0; width: min(100%, 28rem) }
+>>>>>>> origin/main
   .caption { font-size: .65rem }
   .work-index { padding-block: 0 }
   .work-index a { padding: 1.5rem 0; gap: .9rem }

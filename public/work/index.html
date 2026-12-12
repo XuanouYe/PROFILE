@@ -33,11 +33,19 @@
           <p class="intro-copy">I’m a master’s student at Hamburg University of Technology. I build software for manufacturing, integrate machines and simulate how parts perform under load.</p>
         </div>
 
+<<<<<<< HEAD
         <div class="prototype">
           <a href="#hybrid-manufacturing">
             <img src="./casting-prototype.webp" width="895" height="871" alt="Retrofitted HY6040 in the lab, with the tool carriage above the tilting rotary table and all five axes marked">
             <span class="caption">
               <span>Five-axis casting prototype</span>
+=======
+        <div class="specimen">
+          <a class="specimen-link" href="#hybrid-manufacturing">
+            <img src="./thesis-specimen.svg" width="720" height="510" alt="Half-cylinder shown as a solid and a wireframe, 12 mm in diameter and 10 mm long">
+            <span class="caption"><span class="fig-no">Fig. 01</span>
+              <span>Alloy casting specimen</span>
+>>>>>>> origin/main
               <span aria-hidden="true">↘</span>
             </span>
           </a>
@@ -67,6 +75,7 @@
         <div class="entries">
           <article class="entry" id="thesis-cam">
             <p class="context">Bachelor’s thesis · Zhejiang University · 2025–2026</p>
+<<<<<<< HEAD
             <h3>Designing a mold for both printer and mill</h3>
             <p>I wrote a Python CAM system that starts with the casting’s STL model. For each candidate orientation, a genetic algorithm weighs the cavity area that needs print supports against the casting area the mill cannot reach. Both measurements guide the search for a workable orientation.</p>
             <p>Where internal overhangs remain, the software can enlarge the cavity locally. That leaves extra metal for the finishing pass and avoids printing supports inside the mold. It then generates the shell and the channels that admit alloy and vent air.</p>
@@ -81,6 +90,14 @@
               <summary>From mold geometry to Mach3 programs</summary>
               <p>CuraEngine slices the mold. My postprocessor adapts its extrusion commands to the pellet feeder and adds retraction on long travel moves. A separate planner roughs the shell in layers and projects finishing passes onto the casting’s surface. It checks clearance for the cutter and shank against a signed distance field.</p>
               <p>Inverse kinematics converts each tool position and direction into XYZAC axis commands. The postprocessor applies geometric error compensation and adds a clearance move from the last printed bead to the casting inlet. The print and milling programs use the same work origin.</p>
+=======
+            <h3>Five-axis CAM for alloy casting</h3>
+            <p>Developed a Python desktop application that processes STL models, previews geometry and toolpaths, and generates machine instructions for an XYZAC platform.</p>
+            <p class="tools">Python, computational geometry, inverse kinematics</p>
+            <details>
+              <summary>Geometry and motion planning</summary>
+              <p>I used mesh operations to generate molds and casting channels, a genetic algorithm to choose the build orientation, and sampled signed distance fields to estimate collision risk along toolpaths. I then converted each tool pose to machine coordinates and compensated for geometric errors.</p>
+>>>>>>> origin/main
             </details>
             <div class="entry-links">
               <a href="https://github.com/XuanouYe/HASM-for-Alloy-Casting">Source code</a>
@@ -135,6 +152,7 @@
         <div class="entries">
           <article class="entry" id="hybrid-manufacturing">
             <p class="context">Bachelor’s thesis · Zhejiang University · 2025–2026</p>
+<<<<<<< HEAD
             <h3>Printing, casting and milling in one setup</h3>
             <p>Controlling the shape of a gallium–indium alloy while it flows is difficult. I printed a disposable PLA mold to define the shape, then used the mill to strip the shell and finish the metal where the printed layers had left steps. Keeping the mold on the same table preserves its position for cutting.</p>
             <p>I fitted a HY6040 five-axis mill with a pellet extruder and a retractable pneumatic casting nozzle alongside the spindle on the Z carriage. All three tools work over the same A/C rotary table. Mach3 drives the axes and spindle, and a separate Marlin board regulates the extruder temperature.</p>
@@ -142,6 +160,14 @@
             <details>
               <summary>What the benchmark experiment showed</summary>
               <p>I tested the sequence on a half-cylinder 12 mm in diameter and 10 mm long. The milling plan kept the L-shaped feed channel attached to support the casting while the cutter removed the shell and finished the exposed surface. The part came loose before the final cut, leaving the channel attached. The casting retained mold-layer steps on its underside and cutter marks on top.</p>
+=======
+            <h3>Hybrid manufacturing for alloy casting</h3>
+            <p>Retrofitted a five-axis CNC platform to combine pellet-extrusion mold printing, pneumatic alloy casting and in-situ milling. Integrated motion and temperature control and modeled the machine in VERICUT.</p>
+            <p class="tools">Five-axis CNC, CAD, VERICUT, Mach3, Marlin</p>
+            <details>
+              <summary>What the benchmark experiment showed</summary>
+              <p>I printed a PLA mold, cast a 12 mm diameter half-cylinder and machined its surface on the same platform. The part came loose before I could remove the casting gate. The fixture needed to hold the small part more securely during the final cut.</p>
+>>>>>>> origin/main
             </details>
             <div class="entry-links">
               <a href="https://github.com/XuanouYe/HASM-for-Alloy-Casting#experimental-validation">Project documentation</a>
