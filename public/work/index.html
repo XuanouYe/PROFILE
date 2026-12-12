@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Xuanou Ye’s portfolio of engineering software, computational geometry, simulation and digital manufacturing projects.">
+  <meta name="theme-color" content="#faf9f6">
+  <title>Xuanou Ye | Development &amp; Engineering</title>
+  <link rel="icon" href="./xy.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./work.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-layout">
+      <a class="monogram" href="#top" aria-label="Xuanou Ye, home"><img src="./xy.svg" width="56" height="35" alt=""></a>
+      <nav aria-label="Main navigation">
+        <a href="#development">Development</a>
+        <a href="#engineering">Engineering</a>
+        <a href="#education">Education</a>
+      </nav>
+      <a class="profile-link" href="https://github.com/XuanouYe">GitHub <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <div class="shell">
+      <section class="hero" aria-labelledby="name">
+        <div class="intro">
+          <p class="location"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12s-8-7-8-12a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></svg> Hamburg, Germany</p>
+          <h1 id="name">Xuanou Ye</h1>
+          <p class="role">Software development<br>&amp; mechanical engineering</p>
+          <p class="intro-copy">I’m a master’s student at Hamburg University of Technology. I build software for manufacturing, integrate machines and simulate how parts perform under load.</p>
+        </div>
+
+        <div class="specimen">
+          <a class="specimen-link" href="#hybrid-manufacturing">
+            <img src="./thesis-specimen.svg" width="720" height="510" alt="Half-cylinder shown as a solid and a wireframe, 12 mm in diameter and 10 mm long">
+            <span class="caption"><span class="fig-no">Fig. 01</span>
+              <span>Alloy casting specimen</span>
+              <span aria-hidden="true">↘</span>
+            </span>
+          </a>
+        </div>
+      </section>
+
+      <nav class="work-index" aria-label="Explore the portfolio">
+        <a class="development-entry" href="#development">
+          <svg aria-hidden="true" viewBox="0 0 48 48"><path d="m15 13-12 11 12 11M33 13l12 11-12 11M28 6l-8 36"/></svg>
+          <span><strong>Development</strong><small>CAM, numerical algorithms and web tools</small></span>
+          <span class="entry-arrow" aria-hidden="true">↓</span>
+        </a>
+        <a class="engineering-entry" href="#engineering">
+          <svg aria-hidden="true" viewBox="0 0 48 48"><path d="m24 3 19 10.5v21L24 45 5 34.5v-21zM5 13.5 24 24l19-10.5M24 24v21M14.5 8.25l19 10.5v10.5l-9.5 5.25-9.5-5.25v-10.5l19-10.5"/></svg>
+          <span><strong>Engineering</strong><small>Manufacturing, simulation and mechatronics</small></span>
+          <span class="entry-arrow" aria-hidden="true">↓</span>
+        </a>
+      </nav>
+    </div>
+
+    <section class="work-section development" id="development" aria-labelledby="development-heading">
+      <div class="shell section-layout">
+        <div class="section-intro">
+          <h2 id="development-heading">Development</h2>
+          <p>From STL files to machine instructions, and from musical scores to synchronized video.</p>
+        </div>
+        <div class="entries">
+          <article class="entry" id="thesis-cam">
+            <p class="context">Bachelor’s thesis · Zhejiang University · 2025–2026</p>
+            <h3>Five-axis CAM for alloy casting</h3>
+            <p>Developed a Python desktop application that processes STL models, previews geometry and toolpaths, and generates machine instructions for an XYZAC platform.</p>
+            <p class="tools">Python, computational geometry, inverse kinematics</p>
+            <details>
+              <summary>Geometry and motion planning</summary>
+              <p>I used mesh operations to generate molds and casting channels, a genetic algorithm to choose the build orientation, and sampled signed distance fields to estimate collision risk along toolpaths. I then converted each tool pose to machine coordinates and compensated for geometric errors.</p>
+            </details>
+            <div class="entry-links">
+              <a href="https://github.com/XuanouYe/HASM-for-Alloy-Casting">Source code</a>
+              <a href="#hybrid-manufacturing">Hardware and experiment</a>
+            </div>
+          </article>
+
+          <article class="entry">
+            <p class="context">Course project · Zhejiang University · 2025</p>
+            <h3>3D printing CAM</h3>
+            <p>Implemented core modules for STL processing, mesh visualization, slicing, layer-wise toolpaths and G-code generation. Validated the output through physical printing.</p>
+            <p class="tools">Python, VTK, G-code</p>
+          </article>
+
+          <div class="personal-projects" aria-labelledby="personal-heading">
+            <h3 id="personal-heading">AI-assisted personal projects</h3>
+            <article class="entry">
+              <h4>SCOREHELP</h4>
+              <p>I built a tool to follow a score during playback and compare how different musicians play the same passage. It aligns MusicXML with a recording, lets me review the timing and renders a synchronized video.</p>
+              <p class="tools">Python, MusicXML, chroma features, dynamic time warping, Verovio, FFmpeg</p>
+              <div class="entry-links"><a href="https://github.com/XuanouYe/SCOREHELP">Source code</a></div>
+            </article>
+            <article class="entry">
+              <h4>Culture &amp; Life</h4>
+              <p>A local Markdown and Obsidian publishing workflow with structured metadata, a searchable archive, automated validation and deployment to GitHub Pages.</p>
+              <p class="tools">Node.js, Markdown, YAML, GitHub Actions</p>
+              <div class="entry-links">
+                <a href="../life/">Visit the archive</a>
+                <a href="https://github.com/XuanouYe/PROFILE">Source code</a>
+              </div>
+            </article>
+            <article class="entry">
+              <h4>Cineville Douban Helper</h4>
+              <p>I published a Chrome extension that shows Douban ratings alongside Cineville screenings. It matches films by IMDb ID, caches results and offers a title search when a match is missing.</p>
+              <p class="tools">JavaScript, Chrome Manifest V3, DOM APIs, asynchronous requests</p>
+              <div class="entry-links">
+                <a href="https://chromewebstore.google.com/detail/cineville-douban-helper/ifaahdeeaffoopdpgologaflgehhmlfo">Chrome Web Store</a>
+                <a href="https://github.com/XuanouYe/Cineville-Douban">Source code</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="work-section engineering" id="engineering" aria-labelledby="engineering-heading">
+      <div class="shell section-layout">
+        <div class="section-intro">
+          <h2 id="engineering-heading">Engineering</h2>
+          <p>My workshop experience includes CNC turning and milling, alongside CAD, simulation and prototype assembly.</p>
+        </div>
+        <div class="entries">
+          <article class="entry" id="hybrid-manufacturing">
+            <p class="context">Bachelor’s thesis · Zhejiang University · 2025–2026</p>
+            <h3>Hybrid manufacturing for alloy casting</h3>
+            <p>Retrofitted a five-axis CNC platform to combine pellet-extrusion mold printing, pneumatic alloy casting and in-situ milling. Integrated motion and temperature control and modeled the machine in VERICUT.</p>
+            <p class="tools">Five-axis CNC, CAD, VERICUT, Mach3, Marlin</p>
+            <details>
+              <summary>What the benchmark experiment showed</summary>
+              <p>I printed a PLA mold, cast a 12 mm diameter half-cylinder and machined its surface on the same platform. The part came loose before I could remove the casting gate. The fixture needed to hold the small part more securely during the final cut.</p>
+            </details>
+            <div class="entry-links">
+              <a href="https://github.com/XuanouYe/HASM-for-Alloy-Casting#experimental-validation">Project documentation</a>
+              <a href="#thesis-cam">CAM implementation</a>
+            </div>
+          </article>
+          <article class="entry">
+            <p class="context">Engineering simulation internship · Leo Pump Zhejiang Company · 2025</p>
+            <h3>Coupled simulation of plastic pump housings</h3>
+            <p>Analyzed weld lines and fiber orientation in injection-molded housings. Transferred fiber orientation and residual stresses into a structural model and ran static finite element analyses under operating loads.</p>
+            <p class="tools">Autodesk Moldflow, Helius, ANSYS Workbench</p>
+          </article>
+          <article class="entry">
+            <p class="context">Undergraduate research · Zhejiang University · 2023–2024</p>
+            <h3>Climbing robot for in-situ repair</h3>
+            <p>Wrote C/STM32 programs for motion-control tests. Contributed to component selection, CAD modeling and assembly of the test platform, and designed procedures for functional testing.</p>
+            <p class="tools">C, STM32, mechanical assembly, functional testing</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="work-section education" id="education" aria-labelledby="education-heading">
+      <div class="shell section-layout">
+        <div class="section-intro">
+          <h2 id="education-heading">Education</h2>
+        </div>
+        <ol class="education-list">
+          <li>
+            <span class="context">2026–present</span>
+            <div>
+              <h3>Hamburg University of Technology (TUHH)</h3>
+              <p>M.Sc. Computational Methods and Machine Learning in Engineering</p>
+              <p class="tools">Current coursework includes finite element and finite volume methods, numerical PDEs, optimization and applied machine learning.</p>
+            </div>
+          </li>
+          <li>
+            <span class="context">2022–2026</span>
+            <div><h3>Zhejiang University</h3><p>B.Eng. Mechanical Engineering</p></div>
+          </li>
+          <li>
+            <span class="context">2024–2025</span>
+            <div><h3>Technical University of Munich</h3><p>Exchange programme in Mechanical Engineering</p></div>
+          </li>
+          <li>
+            <span class="context">Languages</span>
+            <div><p>Chinese (native), English (C1), German (B2)</p></div>
+          </li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <footer class="shell site-footer">
+    <span>Xuanou Ye</span>
+    <div>
+      <a href="../life/">Culture &amp; Life</a>
+      <a href="https://github.com/XuanouYe">GitHub</a>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+</body>
+</html>
