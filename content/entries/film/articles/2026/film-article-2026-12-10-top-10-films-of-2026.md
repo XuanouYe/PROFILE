@@ -4,7 +4,7 @@ slug: film-article-2026-12-10-top-10-films-of-2026
 publicationDate: 2026-12-10
 excerpt: "My 2026 new-release selection, from No. 10 to No. 1."
 draft: false
-featured: false
+featured: true
 coverageYear: 2026
 subject: film
 longform: true

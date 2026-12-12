@@ -4,7 +4,7 @@ slug: film-article-2026-12-03-top-10-films-of-2023
 publicationDate: 2023-12-31
 excerpt: "My 2023 new-release selection."
 draft: false
-featured: false
+featured: true
 coverageYear: 2023
 subject: film
 longform: true

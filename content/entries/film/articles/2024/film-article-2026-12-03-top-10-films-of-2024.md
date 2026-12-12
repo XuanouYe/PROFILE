@@ -4,7 +4,7 @@ slug: film-article-2026-12-03-top-10-films-of-2024
 publicationDate: 2024-12-31
 excerpt: "My 2024 new-release selection, from No. 10 to No. 1."
 draft: false
-featured: false
+featured: true
 coverageYear: 2024
 subject: film
 longform: true
@@ -25,7 +25,7 @@ M. Night Shyamalan · 2024
 
 ![Still from Trap](/assets/annual-selection/2024-10.png)
 
-The concert scenes in the first half effectively and consistently establish the two identities of the father and the murderer. The darkened stage and auditorium, the brightly lit backstage areas and the police deployed outside create a space charged with multiple meanings. The tense transitions, even up to the escape from the "trap”, obey a Hitchcockian grammar of suspense in which a crisis cannot yet erupt. Shyamalan can also introduce momentary conflicts and ease the pace through unexpected gestures outside the main plot, involving relationships between parents or a dispute between the idol and a teenage girl. The multimedia stage places the idol in an open position; after the interplay of images and the manufacture of an idol, the shift in the object of the crisis in the second half creates a striking contrast. Those passages in which Shyamalan smuggles his own preoccupations into the writing are always so nimble and funny.
+The concert scenes in the first half effectively and consistently establish the two identities of the father and the murderer. The darkened stage and auditorium, the brightly lit backstage areas and the police deployed outside create a space charged with multiple meanings. The tense transitions, even up to the escape from the "trap", obey a Hitchcockian grammar of suspense in which a crisis cannot yet erupt. Shyamalan can also introduce momentary conflicts and ease the pace through unexpected gestures outside the main plot, involving relationships between parents or a dispute between the idol and a teenage girl. The multimedia stage places the idol in an open position; after the interplay of images and the manufacture of an idol, the shift in the object of the crisis in the second half creates a striking contrast. Those passages in which Shyamalan smuggles his own preoccupations into the writing are always so nimble and funny.
 
 ## No. 9 · Desert of Namibia
 

@@ -4,7 +4,7 @@ slug: film-article-2026-11-03-replace-with-title-keywords
 publicationDate: 2026-11-03
 excerpt: Write a short introduction using only your own supplied content.
 draft: true
-featured: false
+featured: true
 coverageYear: 2025
 subject: film
 longform: true

@@ -4,7 +4,7 @@ slug: film-article-2026-12-03-top-10-films-of-2025
 publicationDate: 2025-12-31
 excerpt: "My 2025 new-release selection, from No. 10 to No. 1."
 draft: false
-featured: false
+featured: true
 coverageYear: 2025
 subject: film
 longform: true
