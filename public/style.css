@@ -134,17 +134,28 @@ h1 a, h2 a, h3 a, .subject-link, .masthead-inner a { text-decoration: none; }
 .selected-articles .editorial:only-child { grid-column: 1 / -1; }
 
 /* Recent log, archive and article directory */
-.recent-section { border-top: 1px solid; }
-.recent-section h2, .archive-year h2 { padding: 24px 0; font-size: clamp(36px, 3.6vw, 52px); }
-.recent-section h2 { font-size: clamp(32px, 3.25vw, 46px); }
+.recent-section { margin-top: var(--space); }
+:is(.recent-section, .related) > h2 { margin-bottom: 18px; line-height: 1.16; letter-spacing: -.015em; }
+:is(.recent-section, .related) > h2::before {
+  content: "";
+  display: block;
+  width: 26px;
+  height: 1px;
+  margin-bottom: 16px;
+  background: var(--accent);
+}
+.recent-section > h2 { font-size: 22px; }
+.archive-year h2 { padding: 24px 0; font-size: clamp(36px, 3.6vw, 52px); }
 .archive-year[data-year-group]:not([data-year-group="undated"]) h2 {
   font-size: clamp(34px, 3.25vw, 46px);
   font-variant-numeric: lining-nums tabular-nums;
   letter-spacing: 0;
 }
-.recent-section h2 a::after { content: " ↗"; font: 22px var(--sans); color: var(--accent); vertical-align: middle; }
+.recent-section h2 a::after { content: " ↗"; font: 14px var(--sans); color: var(--accent); vertical-align: middle; }
 .log-list { list-style: none; padding: 0; border-bottom: 1px solid var(--divider); }
 .log-row { display: grid; grid-template-columns: 14% 1fr 10%; gap: 20px; padding: 24px 0; border-top: 1px solid var(--divider); }
+.recent-section .log-row:first-child, .related li:first-child { padding-top: 0; border-top: 0; }
+.recent-section > .quiet-empty { margin-top: 0; }
 .row-date, .row-meta { margin-top: 6px; font-variant-numeric: tabular-nums; }
 .row-meta { text-align: right; font-size: 11px; }
 .row-main h3 { font-size: clamp(23px, 1.95vw, 28px); line-height: 1.2; letter-spacing: -.015em; }
@@ -274,7 +285,8 @@ h1 a, h2 a, h3 a, .subject-link, .masthead-inner a { text-decoration: none; }
 .note-ref a, .note-return { padding: 4px; text-decoration: none; }
 .note-ref a:hover { text-decoration: underline; }
 .note-ref a:target { outline: 2px solid var(--accent); outline-offset: 3px; }
-.prose .article-notes, .related, .entry-credits { margin-top: 52px; border-top: 1px solid; }
+.prose .article-notes, .related, .entry-credits { margin-top: 52px; }
+.prose .article-notes, .entry-credits { border-top: 1px solid; }
 .article-notes { font-size: 16px; color: var(--muted); }
 .article-notes ol { margin: 0; }
 .article-notes li { padding: 8px; }
@@ -282,7 +294,7 @@ h1 a, h2 a, h3 a, .subject-link, .masthead-inner a { text-decoration: none; }
 .article-notes li:target { background: var(--wash); outline: 1px solid var(--divider); }
 .prose .article-notes p { margin: 0; }
 .note-returns { white-space: nowrap; }
-.related h2 { margin: 22px 0; font-size: 36px; }
+.related > h2 { font-size: 18px; }
 .related ul { list-style: none; padding: 0; }
 .related li { font: 24px/1.25 var(--display); padding: 14px 0; border-top: 1px solid var(--divider); }
 .related a { text-decoration: none; }
