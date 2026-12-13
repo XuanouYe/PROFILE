@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import {loadEntries,validate} from '../scripts/content.mjs';
-import {articleIndex,localizedEntry} from '../scripts/localized.mjs';
+import {articleIndex,displayTitle,localizedEntry} from '../scripts/localized.mjs';
 import {matches} from '../public/archive-core.js';
 
 const entry={title:'中文标题',slug:'chinese-article',excerpt:'中文摘要',publicationDate:'2025-10-31',longform:true,subject:'film',language:'zh-CN',draft:false,body:'这是中文正文。',english:null};
@@ -140,4 +140,30 @@ test('article pages omit navigation and Notion originals even for legacy input',
   assert.ok(!html.includes('notion.com'));
   assert.ok(!html.includes('private import note'));
   assert.ok(html.includes('Credited translator'));
+});
+
+test('opera logs borrow the work capitalization without recasing names or custom titles',()=>{
+  const log={...entry,subject:'opera',longform:false,title:'DIE WALKÜRE | Calixto Bieito (2025)',metadata:{Opera:'Die Walküre'}};
+  assert.equal(displayTitle(log),'Die Walküre | Calixto Bieito (2025)');
+  assert.equal(displayTitle({...log,title:'Thoughts on Wagner | Hamburg'}),'Thoughts on Wagner | Hamburg');
+  assert.equal(displayTitle({...log,metadata:{}}),log.title);
+  const html=localizedEntry({...log,title:displayTitle(log)},'en',[log],url);
+  assert.match(html,/Die Walküre <span class="log-credits">Calixto Bieito \(2025\)<\/span>/);
+});
+
+test('each annual top ten renders the matching rank, title, director and year below its still',async()=>{
+  const all=await loadEntries(process.cwd(),false);
+  for (const year of [2023,2024,2025,2026]) {
+    const selection=all.find(e=>e.subject==='film' && e.coverageYear===year);
+    const html=localizedEntry(selection,'en',all,url);
+    const cards=[...html.matchAll(/<figure class="annual-film-card">([\s\S]*?)<\/figure>/g)];
+    assert.equal(cards.length,10,year);
+    for(const [index, [,card]] of cards.entries()){
+      const rank=10-index;
+      assert.ok(card.includes(`src="/PROFILE/assets/annual-selection/${year}-${String(rank).padStart(2,'0')}.png"`));
+      assert.match(card,/<img [^>]+>\s*<figcaption>/);
+      assert.match(card,new RegExp(`class="annual-film-rank">No\\. 0?${rank}</span> <span>[^<]+</span>`));
+      assert.match(card,/class="annual-film-credits"><span>[^<]+<\/span><time datetime="(\d{4})">\1<\/time>/);
+    }
+  }
 });

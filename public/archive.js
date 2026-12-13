@@ -29,3 +29,4 @@ document.querySelector('#reset').addEventListener('click',event=>{event.preventD
 window.addEventListener('popstate',render);
 form.hidden = false;
 render();
+if (location.hash === '#search') form.elements.namedItem('q').focus();

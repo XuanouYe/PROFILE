@@ -3,7 +3,7 @@ import {createHash} from 'node:crypto';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {loadEntries, escape as esc, subjects} from './content.mjs';
-import {archiveUrl, articleIndex, localizedEntry, subjectLink} from './localized.mjs';
+import {archiveUrl, articleIndex, displayTitle, localizedEntry, subjectLink} from './localized.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const config = JSON.parse(await fs.readFile(path.join(root,'site.config.json'),'utf8'));
@@ -18,41 +18,77 @@ async function versionedAsset(name) {
   return url(`/assets/${name}?v=${version}`);
 }
 const [styleUrl, proseUrl] = await Promise.all(['style.css','prose.js'].map(versionedAsset));
-const entries = await loadEntries(process.env.CONTENT_ROOT ? path.resolve(process.env.CONTENT_ROOT) : root, process.env.INCLUDE_EXAMPLES === undefined ? config.includeExamples : process.env.INCLUDE_EXAMPLES === 'true');
+const published = await loadEntries(process.env.CONTENT_ROOT ? path.resolve(process.env.CONTENT_ROOT) : root, process.env.INCLUDE_EXAMPLES === undefined ? config.includeExamples : process.env.INCLUDE_EXAMPLES === 'true');
+const entries = published.map(entry => ({...entry, title:displayTitle(entry)}));
 const date = value => new Intl.DateTimeFormat('en-GB',{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'}).format(new Date(value));
 const time = value => value ? `<time datetime="${value}">${date(value)}</time>` : '<span>Undated</span>';
 const archive = archiveUrl(url);
 const permalink = entry => url(`/life/${entry.slug}/`);
 const badge = entry => entry.demo ? '<span class="demo-tag">Example</span>' : '';
 function layout(title, description, body, {isHome=false,script=''}={}) {
-  const mastheadLink = `<a class="masthead-link" href="${url('/life/')}">${esc(config.title)}</a>`;
+  const wordmark = esc(config.title).replace('&amp;', '<span>&amp;</span>');
+  const mastheadLink = `<a class="masthead-link" href="${url('/life/')}">${wordmark}</a>`;
+  const navigation = `<div class="section-links">
+    <a href="${url('/life/articles/')}">Articles</a>
+    <a href="${archive}">Archive</a>
+    <a class="search-link" href="${archive}#search" aria-label="Search the notebook"><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="10" cy="10" r="7.5"/><path d="m15.4 15.4 6 6"/></svg></a>
+  </div>`;
   return `<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(title)}${title === config.title ? '' : ` | ${esc(config.title)}`}</title><meta name="description" content="${esc(description)}"><meta name="theme-color" content="#FAFAF7"><link rel="stylesheet" href="${styleUrl}"><script type="module" src="${proseUrl}"></script>${script ? `<script type="module" src="${url(`/assets/${script}`)}"></script>` : ''}</head>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(title)}${title === config.title ? '' : ` | ${esc(config.title)}`}</title><meta name="description" content="${esc(description)}"><meta name="theme-color" content="#faf9f5"><link rel="stylesheet" href="${styleUrl}"><script type="module" src="${proseUrl}"></script>${script ? `<script type="module" src="${url(`/assets/${script}`)}"></script>` : ''}</head>
 <body><a class="skip" href="#main">Skip to content</a>
-<header class="site-masthead"><div class="site-shell masthead-inner">${isHome ? `<h1>${mastheadLink}</h1>` : mastheadLink}</div></header>
-<main id="main" tabindex="-1"${isHome ? '' : ' class="site-shell"'}>${body}</main>
-<div class="site-shell"><footer class="site-footer"><span>${esc(config.owner || config.title)}</span><p>A notebook of film, music, and opera.</p></footer></div>
-<a class="home-link" href="${url('/life/')}">HOME</a></body></html>`;
+<header class="site-masthead site-shell">
+  <div class="masthead-inner">
+    ${isHome ? `<h1>${mastheadLink}</h1>` : mastheadLink}
+    <div class="subject-links">${['film','music','opera'].map(subject=>subjectLink(subject,url)).join('')}</div>
+    ${navigation}
+  </div>
+</header>
+<main id="main" tabindex="-1" class="site-shell">${body}</main>
+<footer class="site-footer site-shell"><span>${esc(config.owner || config.title)}</span><p>A notebook of film, music, and opera.</p>
+<nav class="footer-links" aria-label="Personal sites">
+  <a href="${url('/life/')}">Home</a>
+  <a href="${url('/work/')}">Work <span aria-hidden="true">↗</span></a>
+</nav></footer></body></html>`;
 }
+
 function feature(entry, main=false) {
-  return `<article class="editorial ${main?'lead-article':''}"><div class="article-meta">${subjectLink(entry.subject,url)}${badge(entry)}</div><div><h3 lang="${entry.language||'en'}"><a href="${permalink(entry)}">${esc(entry.title)}</a></h3><p class="excerpt" lang="${entry.language||'en'}">${esc(entry.excerpt)}</p><p class="publication">${time(entry.publicationDate)}</p></div></article>`;
+  const language = entry.language || 'en';
+  // The annual countdown ends with its first-place still. Only reuse art in the published post.
+  const cover = main && entry.subject === 'film' && entry.coverageYear
+    ? entry.body.match(/!\[[^\]\n]*\]\((\/assets\/annual-selection\/\d{4}-01\.(?:png|webp|jpe?g))\)/)?.[1]
+    : null;
+  const title = esc(entry.title);
+  const headline = main && entry.coverageYear ? title.replace(/ of (\d{4})$/, ' <span>of $1</span>') : title;
+  return `<article class="editorial${main?' lead-article':''}">
+    ${cover ? `<img class="cover" src="${url(cover)}" alt="" fetchpriority="high">` : ''}
+    <div class="feature-copy">
+      <div class="article-meta">${subjectLink(entry.subject,url)}${badge(entry)}${time(entry.publicationDate)}</div>
+      <h3 lang="${language}"><a href="${permalink(entry)}">${headline}</a></h3>
+      ${entry.excerpt.trim() ? `<p class="excerpt" lang="${language}">${esc(entry.excerpt)}</p>` : ''}
+      ${main ? '<svg class="read-arrow" aria-hidden="true" width="54" height="20" viewBox="0 0 54 20" fill="none" stroke="currentColor" stroke-width="1.45"><path d="M0 10h52m-9-9 9 9-9 9"/></svg>' : ''}
+    </div>
+  </article>`;
 }
 function row(entry) {
   return `<li class="log-row" data-slug="${esc(entry.slug)}"><div class="row-date">${time(entry.publicationDate)}</div><div class="row-main"><h3 lang="${entry.language||'en'}"><a href="${permalink(entry)}">${esc(entry.title)}</a></h3>${entry.excerpt.trim() ? `<p lang="${entry.language||'en'}">${esc(entry.excerpt)}</p>` : ''}</div><div class="row-meta">${subjectLink(entry.subject,url)}${badge(entry)}</div></li>`;
 }
 const examplesNotice = entries.some(e=>e.demo) ? '<aside class="example-notice"><span class="notice-marker" aria-hidden="true"></span><p>Sample notebook <span>These entries demonstrate the site. They are not personal viewing or listening history.</span></p></aside>' : '';
-const selected = entries.filter(e=>e.longform && e.featured);
+// Entries are already sorted by publication date. Give the newest annual its own slot.
+const articles = entries.filter(e=>e.longform);
+const lead = articles.find(e=>e.subject==='film' && e.coverageYear && e.featured) ?? articles[0];
+const selected = articles.filter(e=>e!==lead && !e.coverageYear).slice(0,6);
 const logs = entries.filter(e=>!e.longform && (e.excerpt.trim() || e.body.trim())).slice(0,config.recentLimit || 6);
-const home = `${examplesNotice ? `<div class="site-shell">${examplesNotice}</div>` : ''}
+const home = `${examplesNotice}
 <section class="selected-section" aria-labelledby="selected-heading">
-<div class="section-heading-band"><div class="site-shell section-heading"><h2 id="selected-heading"><a href="${url('/life/articles/')}">Articles</a></h2></div></div>
-<div class="site-shell">${selected.length ? `<div class="selected-articles">${selected.map((e,i)=>feature(e,i===0)).join('')}</div>` : '<p class="quiet-empty">No articles selected yet. New writing will appear here.</p>'}</div>
+  <h2 class="visually-hidden" id="selected-heading">Articles</h2>
+  ${lead ? feature(lead,true) : '<p class="quiet-empty">No articles selected yet. New writing will appear here.</p>'}
+  ${selected.length ? `<div class="selected-articles">${selected.map(e=>feature(e)).join('')}</div>` : ''}
 </section>
 <section class="recent-section" aria-labelledby="recent-heading">
-<div class="section-heading-band"><div class="site-shell section-heading"><h2 id="recent-heading"><a href="${archive}">Recent log</a></h2></div></div>
-<div class="site-shell">${logs.length ? `<ul class="log-list">${logs.map(e=>row(e)).join('')}</ul>`:'<p class="quiet-empty">No records published yet.</p>'}
-<a class="archive-link" href="${archive}">Explore the complete archive <span aria-hidden="true">↗</span></a></div>
-</section>${config.current?.text ? `<div class="site-shell"><section class="current"><h2>Currently</h2><p>${esc(config.current.text)}</p></section></div>`:''}`;
+  <h2 id="recent-heading"><a href="${archive}">Recent log</a></h2>
+  ${logs.length ? `<ul class="log-list">${logs.map(e=>row(e)).join('')}</ul>`:'<p class="quiet-empty">No records published yet.</p>'}
+  <a class="archive-link" href="${archive}">Explore the complete archive <span aria-hidden="true">↗</span></a>
+</section>${config.current?.text ? `<section class="current"><h2>Currently</h2><p>${esc(config.current.text)}</p></section>`:''}`;
 const years = [...new Set(entries.filter(e=>e.publicationDate).map(e=>e.publicationDate.slice(0,4)))];
 const radios = (name, values) => values.map(([value,label],i)=>`<label class="filter-option"><input type="radio" name="${name}" value="${value}" ${i===0?'checked':''}><span>${label}</span></label>`).join('');
 const archiveBody = `<section class="page-intro"><h1>The archive</h1><p>Find a film, a recording, a performance, or a longer thought.</p></section>${examplesNotice}
