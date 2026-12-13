@@ -7,8 +7,8 @@
 1. 在左侧打开 `content` → `entries`，按主题（`film`、`music`、`opera`）、类型（`articles` 长文章、`logs` 短记录）和年份找到对应的 `.md` 文件。Obsidian 会自动保存到本地。
 2. 如需查看实际网页，双击项目里的 `Preview.command`。浏览器会打开本地预览，保存文章后会自动刷新。预览窗口运行期间保留终端窗口。
 3. 完成后，在右侧 Source Control 面板，点击顶部最左侧的 **Commit all changes and sync** 按钮。也可以直接按 **⌘⇧S**，或在命令面板搜索 **Git: Commit-and-sync**。
-4. 看到 push 成功后，GitHub Actions 会自动检查并部署网站。可在 [发布记录](https://github.com/XuanouYe/PROFILE/actions) 查看进度。
-5. 部署成功后访问 [在线网站](https://xuanouye.github.io/PROFILE/life/)。浏览器缓存可能需要刷新一次。
+4. 提交时会先自动构建本地 `dist/`，构建失败会显示错误并阻止提交。看到 push 成功后，GitHub Actions 会自动检查并部署网站。可在 [发布记录](https://github.com/XuanouYe/PROFILE/actions) 查看进度；push 成功不代表网站已完成部署。
+5. 部署成功后访问 [在线网站](https://xuanouye.github.io/PROFILE/life/)。修改同名图片后，生成的图片地址会自动更新版本号，刷新页面即可加载新图。
 
 只在你主动同步时发布。定时提交、定时推送、退出后自动发布都没有启用。Obsidian Sync 付费服务不是这个流程的依赖。
 
@@ -48,6 +48,8 @@
 可以直接把图片粘贴进文章；新图片会放到 `public/assets/uploads/`，使用普通 Markdown 图片语法。当前 Obsidian 配置会生成仓库内完整路径，发布程序会将 `public/assets/...` 转为网站的图片地址。
 
 现有 `/assets/...` 图片链接继续有效。文章间的网页链接可使用 `/life/<slug>/`。请保留普通 Markdown 链接模式，不要改用 Obsidian 的 `[[双链]]` 作为网页链接。
+
+替换插图时，直接覆盖 `public/` 中原来的图片，然后按 **⌘⇧S** 同步即可。无需改文件名、手工复制到 `dist/`，或在 Markdown 中填写版本号。只有图片内容改变时，其生成地址中的版本号才会改变。预览运行时，保存图片也会自动重建并刷新。
 
 ## 出错时
 

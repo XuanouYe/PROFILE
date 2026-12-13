@@ -4,6 +4,7 @@ import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {loadEntries, escape as esc, subjects} from './content.mjs';
 import {archiveUrl, articleIndex, displayTitle, localizedEntry, subjectLink} from './localized.mjs';
+import {versionOutputImages} from './image-versions.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const config = JSON.parse(await fs.readFile(path.join(root,'site.config.json'),'utf8'));
@@ -119,4 +120,5 @@ for (const entry of entries) {
 await fs.writeFile(path.join(out,'index.html'),`<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="refresh" content="0; url=${url('/life/')}"><title>${esc(config.title)}</title></head><body><a href="${url('/life/')}">Open Culture &amp; Life</a></body></html>`);
 await fs.writeFile(path.join(out,'404.html'),layout('Page not found','This page could not be found.',`<section class="page-intro"><h1>Page not found</h1><p>This address may have changed. <a href="${archive}">Look in the archive</a> or <a href="${url('/life/')}">return home</a>.</p></section>`));
 await fs.writeFile(path.join(out,'.nojekyll'),'');
+await versionOutputImages(out, base);
 console.log(`Built ${entries.length} published entries at ${out}; base path: ${base || '/'}`);

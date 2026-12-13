@@ -1,2 +1,16 @@
 #!/bin/sh
-exec "$(git rev-parse --show-toplevel)/.githooks/check-public" --staged
+set -eu
+cd "$(git rev-parse --show-toplevel)"
+.githooks/check-public --staged
+# Obsidian's Commit-and-sync runs this hook even when no preview is open.
+# dist remains generated and ignored; only the source files are committed.
+for node_bin in "$HOME/.local/bin/node" /opt/homebrew/bin/node /usr/local/bin/node; do
+  if [ -x "$node_bin" ]; then
+    exec "$node_bin" scripts/build.mjs
+  fi
+done
+if command -v node >/dev/null 2>&1; then
+  exec node scripts/build.mjs
+fi
+printf '%s\n' 'Node.js is required to build the site before syncing.' >&2
+exit 1
