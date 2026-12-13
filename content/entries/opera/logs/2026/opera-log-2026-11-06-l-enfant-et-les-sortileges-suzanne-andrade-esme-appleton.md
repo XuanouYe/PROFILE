@@ -1,5 +1,5 @@
 ---
-title: L’ENFANT ET LES SORTILÈGES | Suzanne Andrade & Esme Appleton (2017)
+title: L’ENFANT ET LES SORTILÈGES | Suzanne Andrade & Esme Appleton
 slug: opera-log-2026-11-06-l-enfant-et-les-sortileges-suzanne-andrade-esme-appleton
 publicationDate: 2026-11-07
 excerpt: "Ravel's straightforward musical drama is transformed by the theatre company 1927 into a psychological world with a will of its own, full of both humour and menace."

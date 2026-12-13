@@ -1,5 +1,5 @@
 ---
-title: KÁŤA KABANOVÁ | Krzysztof Warlikowski (2025)
+title: KÁŤA KABANOVÁ | Krzysztof Warlikowski
 slug: opera-log-2025-03-28-kata-kabanova-krzysztof-warlikowski
 aliases:
   - opera-fda175fd29fe

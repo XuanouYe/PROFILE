@@ -1,5 +1,5 @@
 ---
-title: DIE TOTE STADT | Simon Stone (2019)
+title: DIE TOTE STADT | Simon Stone
 slug: opera-log-2024-10-08-die-tote-stadt-simon-stone
 aliases:
   - opera-eec749c11a43

@@ -1,5 +1,5 @@
 ---
-title: LUCIE DE LAMMERMOOR | Amélie Niermeyer (2021)
+title: LUCIE DE LAMMERMOOR | Amélie Niermeyer
 slug: opera-log-2026-09-24-lucie-de-lammermoor-amelie-niermeyer
 aliases:
   - opera-f0516b67e5a1

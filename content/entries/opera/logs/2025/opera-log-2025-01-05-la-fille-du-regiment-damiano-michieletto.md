@@ -1,5 +1,5 @@
 ---
-title: LA FILLE DU RÉGIMENT | Damiano Michieletto (2024)
+title: LA FILLE DU RÉGIMENT | Damiano Michieletto
 slug: opera-log-2025-01-05-la-fille-du-regiment-damiano-michieletto
 aliases:
   - opera-b6dc2a3fa30d

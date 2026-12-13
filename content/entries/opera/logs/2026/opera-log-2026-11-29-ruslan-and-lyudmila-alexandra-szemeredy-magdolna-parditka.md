@@ -1,5 +1,5 @@
 ---
-title: RUSLAN AND LYUDMILA | Alexandra Szemerédy & Magdolna Parditka (2025)
+title: RUSLAN AND LYUDMILA | Alexandra Szemerédy & Magdolna Parditka
 slug: opera-log-2026-11-29-ruslan-and-lyudmila-alexandra-szemeredy-magdolna-parditka
 publicationDate: 2026-11-29
 excerpt: "Ruslan's heroic adventures become a contemporary form of heroism: an exploration of his own desires and gender identity."

@@ -1,5 +1,5 @@
 ---
-title: THE EXCURSIONS OF MR. BROUČEK | Robert Carsen (2025)
+title: THE EXCURSIONS OF MR. BROUČEK | Robert Carsen
 slug: opera-log-2025-03-21-the-excursions-of-mr-broucek-robert-carsen
 aliases:
   - opera-53cf8f4d3d44

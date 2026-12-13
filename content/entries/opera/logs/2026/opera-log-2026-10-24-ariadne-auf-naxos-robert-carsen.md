@@ -1,5 +1,5 @@
 ---
-title: ARIADNE AUF NAXOS | Robert Carsen (2008)
+title: ARIADNE AUF NAXOS | Robert Carsen
 slug: opera-log-2026-10-24-ariadne-auf-naxos-robert-carsen
 aliases:
   - opera-da95e2b50171

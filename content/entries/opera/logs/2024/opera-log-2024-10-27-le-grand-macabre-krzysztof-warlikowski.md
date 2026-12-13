@@ -1,5 +1,5 @@
 ---
-title: LE GRAND MACABRE | Krzysztof Warlikowski (2024)
+title: LE GRAND MACABRE | Krzysztof Warlikowski
 slug: opera-log-2024-10-27-le-grand-macabre-krzysztof-warlikowski
 aliases:
   - opera-695994310213

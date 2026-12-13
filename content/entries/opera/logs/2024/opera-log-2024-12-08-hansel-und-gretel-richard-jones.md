@@ -1,5 +1,5 @@
 ---
-title: HÄNSEL UND GRETEL | Richard Jones (2019)
+title: HÄNSEL UND GRETEL | Richard Jones
 slug: opera-log-2024-12-08-hansel-und-gretel-richard-jones
 aliases:
   - opera-abb7adcccbda

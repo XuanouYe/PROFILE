@@ -1,5 +1,5 @@
 ---
-title: DER FLIEGENDE HOLLÄNDER | Peter Konwitschny (2006)
+title: DER FLIEGENDE HOLLÄNDER | Peter Konwitschny
 slug: opera-log-2025-10-02-der-fliegende-hollander-peter-konwitschny
 aliases:
   - opera-2917b76c4126

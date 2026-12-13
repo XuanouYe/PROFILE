@@ -1,5 +1,5 @@
 ---
-title: DAS RHEINGOLD | Tobias Kratzer (2024)
+title: DAS RHEINGOLD | Tobias Kratzer
 slug: opera-log-2024-11-04-das-rheingold-tobias-kratzer
 aliases:
   - opera-ef78c7068f04

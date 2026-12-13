@@ -1,5 +1,5 @@
 ---
-title: AIDA | Damiano Michieletto (2023)
+title: AIDA | Damiano Michieletto
 slug: opera-log-2024-12-13-aida-damiano-michieletto
 aliases:
   - opera-a18f417065e6

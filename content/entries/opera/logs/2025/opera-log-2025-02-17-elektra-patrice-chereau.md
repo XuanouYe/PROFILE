@@ -1,5 +1,5 @@
 ---
-title: ELEKETRA | Patrice Chéreau (2013)
+title: ELEKETRA | Patrice Chéreau
 slug: opera-log-2025-02-17-elektra-patrice-chereau
 aliases:
   - opera-a923a5c76505

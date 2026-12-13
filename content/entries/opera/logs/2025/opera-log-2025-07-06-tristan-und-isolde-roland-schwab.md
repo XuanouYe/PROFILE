@@ -1,5 +1,5 @@
 ---
-title: TRISTAN UND ISOLDE | Roland Schwab (2022)
+title: TRISTAN UND ISOLDE | Roland Schwab
 slug: opera-log-2025-07-06-tristan-und-isolde-roland-schwab
 aliases:
   - opera-23eb0da2e19b

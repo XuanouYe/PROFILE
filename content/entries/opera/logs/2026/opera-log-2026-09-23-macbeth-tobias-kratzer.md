@@ -1,5 +1,5 @@
 ---
-title: MACBETH | Tobias Kratzer (2026)
+title: MACBETH | Tobias Kratzer
 slug: opera-log-2026-09-23-macbeth-tobias-kratzer
 aliases:
   - opera-6b8688d0de06

@@ -1,5 +1,5 @@
 ---
-title: CARMEN | Gabriela Carrizo (2026)
+title: CARMEN | Gabriela Carrizo
 slug: opera-log-2026-08-10-carmen-gabriela-carrizo
 aliases:
   - opera-f90cf216f74c

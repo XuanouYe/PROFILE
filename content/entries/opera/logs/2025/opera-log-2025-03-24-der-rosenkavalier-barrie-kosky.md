@@ -1,5 +1,5 @@
 ---
-title: DER ROSENKAVALIER | Barrie Kosky (2021)
+title: DER ROSENKAVALIER | Barrie Kosky
 slug: opera-log-2025-03-24-der-rosenkavalier-barrie-kosky
 aliases:
   - opera-9a2ad96bec7f

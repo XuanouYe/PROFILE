@@ -1,5 +1,5 @@
 ---
-title: DIE WALKÜRE | Tobias Kratzer (2026)
+title: DIE WALKÜRE | Tobias Kratzer
 slug: opera-log-2026-07-05-die-walkure-tobias-kratzer
 aliases:
   - opera-0fb8730a1edc

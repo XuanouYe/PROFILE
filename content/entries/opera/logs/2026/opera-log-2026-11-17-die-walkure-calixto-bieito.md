@@ -1,5 +1,5 @@
 ---
-title: DIE WALKÜRE | Calixto Bieito (2025)
+title: DIE WALKÜRE | Calixto Bieito
 slug: opera-log-2026-11-17-die-walkure-calixto-bieito
 publicationDate: 2026-11-17
 excerpt: Das Rheingold establishes Valhalla's power through the information control of a data centre, Die Walküre returns to the mythic text to explain how Valhalla functions, creating a certain discontinuity.

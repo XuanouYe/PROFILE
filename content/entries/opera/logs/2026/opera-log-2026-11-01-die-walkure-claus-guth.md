@@ -1,5 +1,5 @@
 ---
-title: DIE WALKÜRE | Claus Guth (2008)
+title: DIE WALKÜRE | Claus Guth
 slug: opera-log-2026-11-01-die-walkure-claus-guth
 aliases:
   - opera-48bfcbdce99e

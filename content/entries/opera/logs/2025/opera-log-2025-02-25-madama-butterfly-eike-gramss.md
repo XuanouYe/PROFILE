@@ -1,5 +1,5 @@
 ---
-title: MADAMA BUTTERFLY | Eike Gramss (1991)
+title: MADAMA BUTTERFLY | Eike Gramss
 slug: opera-log-2025-02-25-madama-butterfly-eike-gramss
 aliases:
   - opera-90c0d736f905

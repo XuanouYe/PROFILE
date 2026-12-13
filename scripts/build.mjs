@@ -34,7 +34,7 @@ function layout(title, description, body, {isHome=false,script=''}={}) {
     <a class="search-link" href="${archive}#search" aria-label="Search the notebook"><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="10" cy="10" r="7.5"/><path d="m15.4 15.4 6 6"/></svg></a>
   </div>`;
   return `<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(title)}${title === config.title ? '' : ` | ${esc(config.title)}`}</title><meta name="description" content="${esc(description)}"><meta name="theme-color" content="#faf9f5"><link rel="stylesheet" href="${styleUrl}"><script type="module" src="${proseUrl}"></script>${script ? `<script type="module" src="${url(`/assets/${script}`)}"></script>` : ''}</head>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(title)}${title === config.title ? '' : ` | ${esc(config.title)}`}</title><meta name="description" content="${esc(description)}"><meta name="theme-color" content="#faf9f5"><link rel="icon" href="${url('/work/xy.svg')}" type="image/svg+xml"><link rel="stylesheet" href="${styleUrl}"><script type="module" src="${proseUrl}"></script>${script ? `<script type="module" src="${url(`/assets/${script}`)}"></script>` : ''}</head>
 <body><a class="skip" href="#main">Skip to content</a>
 <header class="site-masthead site-shell">
   <div class="masthead-inner">

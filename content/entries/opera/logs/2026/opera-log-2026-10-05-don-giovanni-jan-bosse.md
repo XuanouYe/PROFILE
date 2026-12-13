@@ -1,5 +1,5 @@
 ---
-title: DON GIOVANNI | Jan Bosse (2019)
+title: DON GIOVANNI | Jan Bosse
 slug: opera-log-2026-10-05-don-giovanni-jan-bosse
 aliases:
   - opera-9fd87b700160

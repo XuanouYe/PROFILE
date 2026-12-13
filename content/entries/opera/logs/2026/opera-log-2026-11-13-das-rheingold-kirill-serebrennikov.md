@@ -1,5 +1,5 @@
 ---
-title: DAS RHEINGOLD | Kirill Serebrennikov (2026)
+title: DAS RHEINGOLD | Kirill Serebrennikov
 slug: opera-log-2026-11-13-das-rheingold-kirill-serebrennikov
 publicationDate: 2026-11-13
 excerpt: "What disappointed me most was how surprisingly traditional the staging turned out to be."
