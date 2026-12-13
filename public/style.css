@@ -111,7 +111,7 @@ h1 a, h2 a, h3 a, .subject-link, .masthead-inner a { text-decoration: none; }
 .lead-article .feature-copy:only-child { max-width: 910px; margin: var(--space) auto; text-align: center; }
 .lead-article .feature-copy:only-child .article-meta { justify-content: center; }
 .lead-article h3 { margin-top: 20px; font-size: clamp(40px, 4.85vw, 70px); line-height: 1.02; letter-spacing: -.032em; text-wrap: balance; }
-.lead-article h3 span { display: block; color: var(--accent); font-size: .82em; letter-spacing: -.015em; margin-top: .09em; white-space: nowrap; }
+.lead-article h3 span { display: block; color: var(--accent); font-size: .75em; letter-spacing: -.015em; margin-top: .09em; white-space: nowrap; }
 .lead-article h3 a::after { content: ""; position: absolute; inset: 0; }
 .lead-article .excerpt { font-size: clamp(17px, 1.4vw, 20px); line-height: 1.46; margin-top: 22px; max-width: 32ch; }
 .lead-article .feature-copy:only-child .excerpt { margin-inline: auto; max-width: 56ch; }
@@ -136,6 +136,7 @@ h1 a, h2 a, h3 a, .subject-link, .masthead-inner a { text-decoration: none; }
 /* Recent log, archive and article directory */
 .recent-section { border-top: 1px solid; }
 .recent-section h2, .archive-year h2 { padding: 24px 0; font-size: clamp(36px, 3.6vw, 52px); }
+.recent-section h2 { font-size: clamp(32px, 3.25vw, 46px); }
 .archive-year[data-year-group]:not([data-year-group="undated"]) h2 {
   font-size: clamp(34px, 3.25vw, 46px);
   font-variant-numeric: lining-nums tabular-nums;
