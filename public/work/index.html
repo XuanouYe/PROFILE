@@ -68,7 +68,7 @@
           <article class="entry" id="thesis-cam">
             <p class="context">Bachelor's thesis · Zhejiang University · 2025–2026</p>
             <h3>CAM Software for HASM Equipment for Alloy Casting</h3>
-            <p>Built a Python CAM application for Hybrid Additive–Subtractive Manufacturing Equipment, which turns an STL part model into a printable casting mold and machine-ready G-code. It automatically generates the mold and gating system, optimizes the build orientation for printability and cutter access, and generates toolpaths for mold printing and five-axis milling.</p>
+            <p>Built a Python CAM application for Hybrid Additive–Subtractive Manufacturing Equipment, turning an STL part model into a printable casting mold and machine-ready G-code. It automatically generates the mold and gating system, optimizes the build orientation for printability and cutter access, and generates toolpaths for mold printing and five-axis milling.</p>
             <figure class="cam-view">
               <a href="./cam-en.webp" aria-label="Open the full-size English CAM interface">
                 <img src="./cam-en.webp" width="1600" height="1080" loading="lazy" alt="English CAM window with a blue ring and its feed channels on the left, the corresponding red mold in the center and mold parameters on the right">
@@ -120,13 +120,13 @@
             <h3 id="personal-heading">AI-assisted projects</h3>
             <article class="entry">
               <h4>ScoreHelp</h4>
-              <p>I built a tool to follow a score during playback and compare how different musicians play the same passage. It aligns MusicXML with a recording, lets me review the timing and renders a synchronized video.</p>
+              <p>Built a tool to follow a score during playback and compare how different musicians play the same passage, aligning MusicXML with a recording, helping to review the timing and renders a synchronized video.</p>
               <p class="tools">Python, MusicXML, chroma features, dynamic time warping, Verovio, FFmpeg</p>
               <div class="entry-links"><a href="https://github.com/XuanouYe/SCOREHELP">Source code</a></div>
             </article>
             <article class="entry">
               <h4>Cineville Douban Helper</h4>
-              <p>I published a Chrome extension that shows Douban ratings alongside Cineville screenings. It matches films by IMDb ID, caches results and offers a title search when a match is missing.</p>
+              <p>Published a Chrome extension showing Douban ratings alongside Cineville screenings. It matches films by IMDb ID and caches the results.</p>
               <p class="tools">JavaScript, Chrome Manifest V3, DOM APIs, asynchronous requests</p>
               <div class="entry-links">
                 <a href="https://chromewebstore.google.com/detail/cineville-douban-helper/ifaahdeeaffoopdpgologaflgehhmlfo">Chrome Web Store</a>
@@ -146,10 +146,10 @@
         </div>
         <div class="entries">
           <article class="entry" id="hybrid-manufacturing">
-            <p class="context">Bachelor’s thesis · Zhejiang University · 2025–2026</p>
-            <h3>Printing, casting and milling in one setup</h3>
-            <p>Gallium–indium alloy flows too readily to hold a printed shape. I used a disposable PLA mold to define the geometry, then machined the shell and the solidified metal on the same table.</p>
-            <p>I retrofitted a HY6040 mill with a G5 Pro pellet extruder and a retractable pneumatic dispensing nozzle. Both sit beside the spindle on the Z carriage above an A/C rotary table. Mach3 and Flymotion coordinate motion and spindle speed. A separate Marlin board regulates the extruder temperature with PID control.</p>
+            <p class="context">Bachelor's thesis · Zhejiang University · 2025–2026</p>
+            <h3>Experimental Prototype of HASM Equipment for Alloy Casting</h3>
+            <p>The high fluidity of the gallium–indium alloy makes it difficult to retain the intended geometry during direct deposition. To address this, a sacrificial PLA mold was 3D-printed to define the casting geometry. After solidification, the mold shell and the alloy casting were machined on the same machine table.</p>
+            <p>Retrofitted a HY6040 mill with a G5 Pro pellet extruder and a retractable pneumatic dispensing nozzle. Both sit beside the spindle on the Z carriage above an A/C rotary table. Mach3 and Flymotion coordinate motion and spindle speed. A separate Marlin board regulates the extruder temperature with PID control.</p>
             <p class="tools">Five-axis CNC · VERICUT · Mach3 · Marlin · Pneumatics</p>
             <h4 id="simulation">Workflow validation</h4>
             <p>I validated the workflow through VERICUT simulations, tests of individual process steps and end-to-end testing.</p>
@@ -224,19 +224,19 @@
                 </svg>
                 <div class="step" id="verification">
                   <h5>Checking the whole machine</h5>
-                  <p>I sampled the cutter and shank along each move and checked their distance from protected surfaces using a signed distance field. The planner can lift or reorient the tool between passes. In VERICUT, I checked the resulting five-axis motion against the full machine model for interference.</p>
+                  <p>Sampled the cutter and shank along each move and checked their distance from protected surfaces using a signed distance field. The planner can lift or reorient the tool between passes. Checked the resulting five-axis motion against the full machine model for interference with Vericut.</p>
                 </div>
                 <div class="step" id="printing">
                   <h5>Printing a sealed cavity</h5>
-                  <p>I compared wall thicknesses from 1 to 5 mm. A 2 mm offset kept the mold closed while limiting PLA use. I also varied the runner diameter to balance filling against printability and selected 6 mm as the default.</p>
+                  <p>Compared wall thicknesses from 1 to 5 mm. A 2 mm offset kept the mold closed while limiting PLA use. Varied the runner diameter to balance filling against printability and selected 6 mm as the default.</p>
                 </div>
                 <div class="step" id="casting">
                   <h5>Filling the mold at room temperature</h5>
-                  <p>I prepared a gallium–indium mixture with copper powder, controlled surface oxidation and tested its flow before injection. The pneumatic nozzle fed the alloy through the lower inlet. The riser above the cavity provided a reservoir during solidification.</p>
+                  <p>Prepared a gallium–indium mixture with copper powder, controlled surface oxidation and tested its flow before injection. The pneumatic nozzle fed the alloy through the lower inlet. The riser above the cavity provided a reservoir during solidification.</p>
                 </div>
                 <div class="step" id="milling">
                   <h5>Keeping the casting in position</h5>
-                  <p>I divided the milling plan into shell removal, riser removal, surface finishing and gate removal. The sequence keeps the L-shaped feed channel in place as temporary support while the mill exposes and finishes the metal.</p>
+                  <p>Divided the milling plan into shell removal, riser removal, surface finishing and gate removal. The sequence keeps the L-shaped feed channel in place as temporary support while the mill exposes and finishes the metal.</p>
                 </div>
               </div>
             </fieldset>
@@ -248,8 +248,8 @@
           <article class="entry">
             <p class="context">Engineering simulation internship · Leo Pump Zhejiang Company · 2025</p>
             <h3>Coupled simulation of plastic pump housings</h3>
-            <p>Analyzed weld lines and fiber orientation in injection-molded housings. Transferred fiber orientation and residual stresses into a structural model and ran static finite element analyses under operating loads.</p>
-            <p class="tools">Autodesk Moldflow, Helius, ANSYS Workbench</p>
+            <p>Extended the company's existing ANSYS static structural analysis workflow by integrating injection-molding simulation. Based on the observed failure patterns of tested specimens, I proposed using mold-flow simulations to predict weld lines, fiber orientation and process-induced residual stresses, incorporating these effects into the structural models. I applied the workflow to two plastic pump housing designs under operating loads. The analyses yielded favorable results and the company adopted the workflow.</p>
+            <p class="tools">Autodesk Moldflow · Helius · ANSYS Workbench</p>
           </article>
           <article class="entry">
             <p class="context">Undergraduate research · Zhejiang University · 2023–2024</p>
@@ -285,7 +285,7 @@
           </li>
           <li>
             <span class="context">Languages</span>
-            <div><p>Chinese (native), English (C1), German (B2)</p></div>
+            <div><p>Chinese, English (C1), German (B2)</p></div>
           </li>
         </ol>
       </div>
