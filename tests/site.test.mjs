@@ -56,6 +56,13 @@ for(const base of ['', '/PROFILE']) test(`static output and every local link res
   for(const file of files.filter(f=>f.endsWith('.html'))) {
     const html=await fs.readFile(file,'utf8');
     assert.ok(!html.includes('Unpublished example'));
+    if (html.includes('class="site-masthead site-shell"')) {
+      const footers = html.match(/<footer\b[^>]*>[\s\S]*?<\/footer>/g) ?? [];
+      assert.equal(footers.length, 1, file);
+      for (const route of ['/life/', '/work/']) {
+        assert.ok(footers[0].includes(`href="${base}${route}"`), `${file}: missing footer link to ${route}`);
+      }
+    }
     for(const [,raw] of html.matchAll(/(?:href|src)="([^"]+)"/g)) {
       if(!raw.startsWith('/')) continue;
       const pathname=new URL(raw.replaceAll('&amp;','&'),'https://example.test').pathname;
@@ -78,6 +85,13 @@ for(const base of ['', '/PROFILE']) test(`static output and every local link res
   const archive=await fs.readFile(path.join(outputRoot,'life/archive/index.html'),'utf8');
   const home=await fs.readFile(path.join(outputRoot,'life/index.html'),'utf8');
   assert.ok(!home.includes('rating-only-log'));
+  assert.match(home, /class="editorial lead-article"[\s\S]*?A year in company/);
+  const grid=home.split('class="selected-articles"')[1].split('</section>')[0];
+  assert.doesNotMatch(grid,/A year in company/);
+  assert.match(grid,/The space between scenes[\s\S]*An opera programme, in translation/);
+  assert.doesNotMatch(home, /class="cover"/, 'a text-only lead should not reserve artwork');
+  assert.ok(home.includes(`href="${base}/life/archive/#search"`));
+  assert.ok(home.includes(`href="${base}/life/articles/"`));
   assert.ok(home.includes('tokyo-story-log'));
   for (const page of [home, archive]) {
     const row = page.match(/<li class="log-row" data-slug="tokyo-story-log">.*?<\/li>/)?.[0];
@@ -98,7 +112,9 @@ test('removing examples builds a clean empty site',async()=>{
   assert.ok(!html.includes('Sample notebook'));
   assert.match(html,/No records published yet/);
 });
-test('text palette meets WCAG AA on paper and filter wash',()=>{
+test('text palette meets WCAG AA on paper and filter wash',async()=>{
+  const css = await fs.readFile('public/style.css','utf8');
+  const color = key => css.match(new RegExp('--'+key+': *#([a-f0-9]{6});','i'))[1];
   const luminance = hex => hex.match(/\w\w/g).map(v=>parseInt(v,16)/255).map(v=>v<=.04045?v/12.92:((v+.055)/1.055)**2.4).reduce((sum,v,i)=>sum+v*[.2126,.7152,.0722][i],0);
-  for(const ink of ['263B53','52646F','39766F']) for(const paper of ['FAFAF7','EDF1EC']) assert.ok((luminance(paper)+.05)/(luminance(ink)+.05)>=4.5);
+  for(const ink of ['ink','muted','accent'].map(color)) for(const paper of ['paper','wash'].map(color)) assert.ok((luminance(paper)+.05)/(luminance(ink)+.05)>=4.5);
 });

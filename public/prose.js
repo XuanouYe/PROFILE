@@ -23,7 +23,7 @@ if (shareControls && typeof navigator.share === 'function') {
   }
 }
 
-const justifiedBlocks = ':is(.prose p, .prose li, .excerpt, .row-main p):not(:lang(zh))';
+const justifiedBlocks = ':is(.prose p, .prose li):not(:lang(zh))';
 const spacesByBlock = new Map();
 const walker = document.createTreeWalker(document.querySelector('main'), NodeFilter.SHOW_TEXT);
 

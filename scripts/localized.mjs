@@ -8,6 +8,15 @@ export function subjectLink(subject, url) {
   return `<a class="subject-link" href="${esc(archiveUrl(url, {subject}))}">${esc(subject)}</a>`;
 }
 
+// Use the original-language work name for legacy "OPERA | Director (year)" labels.
+export function displayTitle(entry) {
+  const work = entry.metadata?.Opera;
+  if (entry.subject !== 'opera' || entry.longform || !work) return entry.title;
+  const [name, credits] = entry.title.split(' | ', 2);
+  if (!credits || name !== name.toUpperCase()) return entry.title;
+  return work + entry.title.slice(name.length);
+}
+
 // The interface is English; language attributes describe the writing itself.
 const view = entry => entry.english || entry;
 const contentLanguage = entry => entry.english ? 'en' : entry.language || 'en';
@@ -20,6 +29,10 @@ export function articleIndex(entries,lang,url) {
 }
 export function localizedEntry(entry,lang,entries,url) {
   const article=entry.longform, content=view(entry), language=contentLanguage(entry);
+  const title = esc(content.title);
+  const heading = !article && ['opera','music'].includes(entry.subject)
+    ? title.replace(/ \| (.+)$/, ' <span class="log-credits">$1</span>')
+    : title;
   const date=value=>new Intl.DateTimeFormat('en-GB',{year:'numeric',month:'short',day:'numeric',timeZone:'UTC'}).format(new Date(value));
   const notes=new Map(), references=new Map();
   const source=content.body.replace(/^\[\^(\d+)\]:[ \t]+(.+)$/gm,(_,id,text)=>{notes.set(id,text);return '';});
@@ -77,15 +90,16 @@ export function localizedEntry(entry,lang,entries,url) {
     body+=`<section class="article-notes" role="doc-endnotes" aria-labelledby="article-notes-title"><h2 id="article-notes-title">Notes</h2><ol>${items}</ol></section>`;
   }
   const metadata={Subject:entry.subject,...Object.fromEntries(detailFields(entry).map(key=>[key,entry.metadata?.[key] ?? ''])),Rating:entry.rating ?? ''};
+  const hasDetails=Object.entries(metadata).some(([key,value])=>key!=='Subject' && value!=='');
   const detailValue=value=>String(value).split('\n').map(line=>/^\d{4}-\d{2}-\d{2}$/.test(line)?esc(date(line)):esc(line)).join('<br>');
   const details=Object.entries(metadata).map(([key,value])=>`<div class="detail-item"><dt>${esc(key)}:</dt><dd>${value === '' ? '<span class="detail-empty" aria-label="Not supplied">—</span>' : key === 'Rating' ? `<span class="rating" aria-label="${value} out of 5">${'★'.repeat(Math.floor(value))}${value % 1 ? '☆' : ''}${value === 0 ? '—' : ''}</span>` : detailValue(value)}</dd></div>`).join('');
   const creditNames={sourceLanguage:'Source language',translator:'Transcription / translation',originalAuthor:'Original author',sourceTitle:'Source title'};
   const related=entries.filter(e=>e.slug!==entry.slug&&((entry.related||[]).includes(e.slug)||(e.related||[]).includes(entry.slug)||(entry.performanceIds||[]).some(id=>(e.performanceIds||[]).includes(id))||(!(entry.performanceIds?.length)&&!(e.performanceIds?.length)&&(entry.workIds||[]).some(id=>(e.workIds||[]).includes(id)))));
   const dateHtml=entry.publicationDate?`Published <time datetime="${entry.publicationDate}">${date(entry.publicationDate)}</time>`:'Publication date not supplied';
-  return `<article class="entry localized-entry ${article?'':'log-entry'}"><header class="entry-header"><div class="entry-kind">${subjectLink(entry.subject,url)}</div><h1 lang="${language}">${esc(content.title)}</h1><p class="publication">${dateHtml}</p></header>
-  <div class="entry-layout"><aside class="entry-details"><h2>Details</h2><dl class="details-list">${details}</dl></aside><div class="prose" lang="${language}">${body}</div></div>
+  return `<article class="entry localized-entry ${article?'':'log-entry'}"><header class="entry-header"><div class="entry-kind">${subjectLink(entry.subject,url)}</div><h1 lang="${language}">${heading}</h1><p class="publication">${dateHtml}</p></header>
+  <div class="entry-layout${hasDetails?' has-details':''}"><aside class="entry-details"><h2>Details</h2><dl class="details-list">${details}</dl></aside><div class="prose" lang="${language}">${body}</div></div>
   ${related.length?`<section class="related"><h2>Related entries</h2><ul>${related.map(e=>`<li><a href="${url(`/life/${e.slug}/`)}" lang="${contentLanguage(e)}">${esc(view(e).title)}</a></li>`).join('')}</ul></section>`:''}
   ${entry.translation?`<section class="entry-credits"><h2>Credits</h2><dl>${Object.entries(entry.translation).filter(([key])=>key!=='sourceUrl').map(([k,v])=>`<dt>${esc(creditNames[k]||k)}</dt><dd>${esc(v)}</dd>`).join('')}</dl></section>`:''}
-  <footer class="entry-share" data-share-path="${esc(url(`/life/${entry.slug}/`))}" hidden><button type="button">Share</button><span role="status"></span></footer>
+  <div class="entry-share" data-share-path="${esc(url(`/life/${entry.slug}/`))}" hidden><button type="button">Share</button><span role="status"></span></div>
   </article>`;
 }
