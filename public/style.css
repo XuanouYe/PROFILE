@@ -240,7 +240,7 @@ h1 a, h2 a, h3 a, .subject-link, .masthead-inner a { text-decoration: none; }
 .prose :is(p, li) { text-align: justify; text-align-last: start; hyphens: manual; }
 .prose .auto-hyphenate { hyphens: auto; }
 .prose .measure-word-spacing { text-align: start; }
-.entry:not(.log-entry) .prose:lang(en) > p:first-child::first-letter {
+.entry .prose:lang(en) > p:first-child::first-letter {
   float: left;
   font: normal 3.75em/.8 "Times New Roman", serif;
   color: var(--accent);
