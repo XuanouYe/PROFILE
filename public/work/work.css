@@ -271,18 +271,7 @@ details p { margin-top: .8rem; border-left: 2px solid var(--accent); padding-lef
 #mill:checked ~ #milling { display: block }
 #verify:checked ~ svg .plot-verify, #print:checked ~ svg .plot-print,
 #cast:checked ~ svg .plot-cast, #mill:checked ~ svg .plot-mill { display: inline }
-.observations { margin-bottom: 0 }
-.observations div {
-  padding: 1rem 0;
-  border-top: 1px solid var(--line);
-  display: grid;
-  grid-template-columns: 27% 1fr;
-  gap: 4%;
-}
-.observations dt { font-weight: 500 }
-.observations dd { margin: 0; color: #44494d }
 @media (max-width: 34rem) {
-  .observations div { grid-template-columns: 1fr; gap: .25rem }
   .sequence label { font-size: .9rem }
   .process legend { font-size: .69rem }
   .process-plot text { font-size: 19px }

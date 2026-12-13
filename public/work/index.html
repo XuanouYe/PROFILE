@@ -105,7 +105,7 @@
             </div>
             <div class="entry-links">
               <a href="https://github.com/XuanouYe/HASM-for-Alloy-Casting">Source code</a>
-              <a href="#hybrid-manufacturing">Machine, simulation and trials</a>
+              <a href="#hybrid-manufacturing">Machine and workflow validation</a>
             </div>
           </article>
 
@@ -123,15 +123,6 @@
               <p>I built a tool to follow a score during playback and compare how different musicians play the same passage. It aligns MusicXML with a recording, lets me review the timing and renders a synchronized video.</p>
               <p class="tools">Python, MusicXML, chroma features, dynamic time warping, Verovio, FFmpeg</p>
               <div class="entry-links"><a href="https://github.com/XuanouYe/SCOREHELP">Source code</a></div>
-            </article>
-            <article class="entry">
-              <h4>Culture &amp; Life</h4>
-              <p>A local Markdown and Obsidian publishing workflow with structured metadata, a searchable archive, automated validation and deployment to GitHub Pages.</p>
-              <p class="tools">Node.js, Markdown, YAML, GitHub Actions</p>
-              <div class="entry-links">
-                <a href="../life/">Visit the archive</a>
-                <a href="https://github.com/XuanouYe/PROFILE">Source code</a>
-              </div>
             </article>
             <article class="entry">
               <h4>Cineville Douban Helper</h4>
@@ -160,8 +151,8 @@
             <p>Gallium–indium alloy flows too readily to hold a printed shape. I used a disposable PLA mold to define the geometry, then machined the shell and the solidified metal on the same table.</p>
             <p>I retrofitted a HY6040 mill with a G5 Pro pellet extruder and a retractable pneumatic dispensing nozzle. Both sit beside the spindle on the Z carriage above an A/C rotary table. Mach3 and Flymotion coordinate motion and spindle speed. A separate Marlin board regulates the extruder temperature with PID control.</p>
             <p class="tools">Five-axis CNC · VERICUT · Mach3 · Marlin · Pneumatics</p>
-            <h4 id="simulation">Simulation and machine trials</h4>
-            <p>I checked cutter clearance in the CAM software, simulated machine motion in VERICUT and tested the paths on the HY6040. The physical trials also let me examine how printing, filling and cutting affected the same surface.</p>
+            <h4 id="simulation">Workflow validation</h4>
+            <p>I validated the workflow through VERICUT simulations, tests of individual process steps and end-to-end testing.</p>
             <fieldset class="process">
               <legend>Process schematic · Select a stage</legend>
               <div class="sequence">
@@ -249,13 +240,6 @@
                 </div>
               </div>
             </fieldset>
-            <h4 id="experiments">What the trials showed</h4>
-            <p>I found that a mark on the metal could originate several steps earlier. Comparing the mold texture with the machined surface helped me distinguish printing defects from filling and cutting defects.</p>
-            <dl class="observations">
-              <div><dt>Layer marks</dt><dd>The metal picked up the printed steps on shallow slopes. I proposed finer local layers and a steeper build angle on critical surfaces.</dd></div>
-              <div><dt>Incomplete filling</dt><dd>I observed short fills, pores and inclusions. Trapped air and oxide films were likely contributors. I proposed shorter flow paths and vents at high points.</dd></div>
-              <div><dt>Tool marks</dt><dd>The 4.8 mm flat end mill left material in tight curves. I proposed a local finishing pass with a smaller cutter or closer spacing.</dd></div>
-            </dl>
             <div class="entry-links">
               <a href="#thesis-cam">CAM implementation</a>
               <a href="https://github.com/XuanouYe/HASM-for-Alloy-Casting">Project repository</a>
