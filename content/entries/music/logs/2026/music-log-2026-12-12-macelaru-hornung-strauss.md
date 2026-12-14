@@ -21,3 +21,5 @@ metadata:
   Venue: Kölner Philharmonie
   Performance date: 2026-12-12
 ---
+
+Concerts that showed the skill as a conductor. Amid the wealth of material in *Don Quixote*, Măcelaru handled the abrupt shifts particularly well. In the seventh variation, the wind machine, harp and woodwinds generated tremendous energy, while ideas of contrasting character rose and receded within a single sustained line. Webern's music likewise continually assumes new shapes, requiring every player to fulfil their role within the whole amid the intricate orchestration. In Wagner, the material kept transforming and the weight kept accumulating, with no sense of closure. The music plunged straight in and unfolded as one long arc, gradually rising and then falling. Măcelaru’s command of both fleeting internal shifts and the shaping of long phrases made this a very fine concert.
