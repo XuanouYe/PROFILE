@@ -2,7 +2,7 @@
 title: WDR Sinfonieorchester | Cristian Măcelaru
 slug: music-log-2026-12-12-macelaru-hornung-strauss
 publicationDate: 2026-12-12
-excerpt: ""
+excerpt: "Concerts that showed the skill as a conductor."
 draft: false
 language: en
 subject: music
