@@ -3,7 +3,7 @@ title: Orchestre de Paris | Esa-Pekka Salonen
 slug: music-log-2026-04-18-salonen-capucon-mozart
 aliases:
   - music-2026-04-18-salonen-capucon-mozart
-publicationDate: 2026-04-17
+publicationDate: 2026-04-18
 excerpt: ""
 draft: false
 language: en
@@ -21,5 +21,5 @@ metadata:
   Conductor: Esa-Pekka Salonen
   Orchestra: Orchestre de Paris
   Venue: Shanghai Oriental Art Center
-  Performance date: 2026-04-17
+  Performance date: 2026-04-18
 ---
