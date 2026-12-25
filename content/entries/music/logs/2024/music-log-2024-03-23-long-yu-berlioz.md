@@ -13,7 +13,7 @@ metadata:
   Programme: |-
     Qigang Chen：Un temps disparu for Erhu and Orchestra（Erhu: Yiwen Lu）
     
-    Hector Berlioz：Symphonie fantastique: Épisode de la vie d’un artiste, Op. 14
+    Hector Berlioz：Symphonie fantastique: Épisode de la vie d'un artiste, Op. 14
   Conductor: Long Yu
   Orchestra: Hangzhou Philharmonic Orchestra
   Venue: Hangzhou Grand Theatre

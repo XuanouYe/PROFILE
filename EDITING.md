@@ -35,6 +35,8 @@
 
 ## 添加文章
 
+页面文字统一使用英文半角直引号，外层用 `"`，嵌套用 `'`。所有格、缩写、外文省音也用半角撇号，例如 `"transparency"`、`Sibelius's`、`l'Oye`。标题、摘要、正文、Programme 等详情、图注和脚注均适用。粘贴后请检查自动转换的弯引号。
+
 先复制 `templates/` 里的适合模板到 `content/drafts/`，用新的文件名与 slug 写作。准备公开时，改为 `draft: false`，再按主题、类型和发布日期年份移入对应目录，例如 `content/entries/film/articles/2026/`。无日期短记录放在对应的 `logs/undated/`。不要把“Format”或“Focus”字段加回来。
 
 ## 文章注释

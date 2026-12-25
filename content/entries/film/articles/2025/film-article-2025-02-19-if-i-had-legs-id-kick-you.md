@@ -1,5 +1,5 @@
 ---
-title: "If I Had Legs I’d Kick You: Do Not Expect Too Much from A24"
+title: "If I Had Legs I'd Kick You: Do Not Expect Too Much from A24"
 slug: film-article-2025-02-19-if-i-had-legs-id-kick-you
 publicationDate: 2025-02-17
 excerpt: "At the beginning of the century, American independent cinema saw the rise of mumblecore."
@@ -10,16 +10,16 @@ subject: film
 longform: true
 rating: null
 metadata:
-  Film: "If I Had Legs I’d Kick You"
+  Film: "If I Had Legs I'd Kick You"
   Director: "Mary Bronstein"
   Year: 2025
 ---
 
-At the beginning of the century, American independent cinema saw the rise of mumblecore. Mary Bronstein made the awkward, sensitive *Yeast* (2008), introducing us to herself and Greta Gerwig. Gerwig has since made *Lady Bird* and *Barbie* and become president of the Cannes jury, while Bronstein's husband Ronald helped the Safdie brothers write such well-known films as *Go Get Some Rosemary*, *Uncut Gems* and *Good Time*. Now Mary Bronstein returns to our attention with her second feature, *If I Had Legs I’d Kick You*, in the Berlinale competition.
+At the beginning of the century, American independent cinema saw the rise of mumblecore. Mary Bronstein made the awkward, sensitive *Yeast* (2008), introducing us to herself and Greta Gerwig. Gerwig has since made *Lady Bird* and *Barbie* and become president of the Cannes jury, while Bronstein's husband Ronald helped the Safdie brothers write such well-known films as *Go Get Some Rosemary*, *Uncut Gems* and *Good Time*. Now Mary Bronstein returns to our attention with her second feature, *If I Had Legs I'd Kick You*, in the Berlinale competition.
 
 Rose Byrne plays a young mother whose exhausted face floats in anxiety, never finding a place to rest before the camera. Bronstein pursues this strategy unwaveringly: often all we see is Byrne's expression, never the daughter's face.
 
-*Yeast* depicted a circumscribed world of friendships; beneath its trembling handheld photography, we could always see uneasy, awkward bodies. *If I Had Legs I’d Kick You* is more fragmented, portraying a life entirely out of control through constantly brewing crises. The technical means have been updated, but they have not opened up further possibilities.
+*Yeast* depicted a circumscribed world of friendships; beneath its trembling handheld photography, we could always see uneasy, awkward bodies. *If I Had Legs I'd Kick You* is more fragmented, portraying a life entirely out of control through constantly brewing crises. The technical means have been updated, but they have not opened up further possibilities.
 
 The A24 sensibility infects every corner of the image, like the irreparable hole in the ceiling: the noises continually disrupting our hearing (the telephone, the feeding-tube alarm), the occasional fright, and the hallucinations rendered through deep-space effects. Everything seems excessively palpable yet works all too superficially on the image, imbued with contrived instability and meaningless attempts at self-rescue.
 

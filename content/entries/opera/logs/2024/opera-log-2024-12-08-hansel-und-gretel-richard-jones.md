@@ -4,7 +4,7 @@ slug: opera-log-2024-12-08-hansel-und-gretel-richard-jones
 aliases:
   - opera-abb7adcccbda
 publicationDate: 2024-12-08
-excerpt: "A classic children’s opera with unexpectedly conventional visual design."
+excerpt: "A classic children's opera with unexpectedly conventional visual design."
 draft: false
 language: en
 rating: 4

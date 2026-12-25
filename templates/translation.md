@@ -19,7 +19,7 @@ A short introduction to the source and the translation.
 <p>Replace with the supplied translation text.</p>
 </div>
 
-## Translator’s notes
+## Translator's notes
 
 Your notes, if needed. Do not invent attribution or source passages.
 

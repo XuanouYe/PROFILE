@@ -1,0 +1,13 @@
+---
+description: 统一网站页面的英文半角直引号与撇号
+alwaysApply: true
+---
+
+# 页面引号
+
+创建、导入、翻译或修改页面时，所有可见文字均使用英文半角直引号。范围包括标题、摘要、正文、Programme 等详情、图注、脚注和界面文字。
+
+- 外层用双引号 `"`，嵌套用单引号 `'`，例如 `"He called it 'transparent'."`。
+- 所有格、缩写和外文省音用半角撇号 `'`，例如 `Sibelius's`、`don't`、`l'Oye`。
+- 将 `“transparency”` 改为 `"transparency"`。保留作品原文和重音符号。
+- 在 YAML、Markdown 和 HTML 中按对应语法转义，保留链接目标、代码和标识符。检查生成页面的实际显示。

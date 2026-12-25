@@ -1,5 +1,5 @@
 ---
-title: Jakub Józef Orliński | Il Pomo d’Oro
+title: Jakub Józef Orliński | Il Pomo d'Oro
 slug: music-log-2026-03-19-orlinski-il-pomo-doro
 aliases:
   - music-2026-03-19-orlinski-il-pomo-doro
@@ -13,7 +13,7 @@ medium: live
 rating: 3.5
 metadata:
   Programme: |-
-    Claudio Monteverdi："E pur io torno" from L’incoronazione di Poppea, SV 308
+    Claudio Monteverdi："E pur io torno" from L'incoronazione di Poppea, SV 308
     
     Claudio Monteverdi：Voglio di vita uscir, SV 337
     
@@ -25,7 +25,7 @@ metadata:
     
     Johann Caspar Kerll：Sonata for Two Violins in F major
     
-    Barbara Strozzi：L’amante consolato, Op. 2
+    Barbara Strozzi：L'amante consolato, Op. 2
     
     Francesco Cavalli："Incomprensibil nume" from Pompeo Magno
     
@@ -35,12 +35,12 @@ metadata:
     
     Antonio Sartorio："La certezza di sua fede" from Antonino e Pompeiano
     
-    Giovanni Cesare Netti："Quanto più la donna invecchia" and "Son vecchia, pazienza" from L’Adamiro
+    Giovanni Cesare Netti："Quanto più la donna invecchia" and "Son vecchia, pazienza" from L'Adamiro
     
     Adam Jarzębski：Tamburetta from Canzoni e concerti
     
     Sebastiano Moratelli："Lungi dai nostri cor" from La faretra smarrita
-  Orchestra: Il Pomo d’Oro
+  Orchestra: Il Pomo d'Oro
   Venue: Cadillac Shanghai Concert Hall
   Performance date: 2026-03-19
 ---

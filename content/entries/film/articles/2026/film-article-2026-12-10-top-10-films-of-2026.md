@@ -59,13 +59,13 @@ Angela Schanelec · 2026
 
 Schanelec's ellipses, gaps and estranged performances have assumed another form, one capable of reorganising language, bodies and space through form itself. Time after an event is extended; the perception of space is delayed. Other angles on the office appear only after a long, static conversation. Long after a discussion of dancing, we see an extended passage of Thomas dancing, along with Clara's gaze from behind an obstruction. In the park, we hear brass instruments, but the cut to a wide shot revealing the band is long delayed. They play for a while longer, then we watch them put up umbrellas and shelter from the rain: three kinds of sound occurring in sequence. Outside this fractured time, there is a walk from day into night, handled very differently from the one in *All of a Sudden*. Bodies draw close only occasionally, and the closest moments exist only in words. Language, too, begins sparsely, then seems to become excessive through repeated explanation.
 
-## No. 5 · Le Journal d’une femme de chambre
+## No. 5 · Le Journal d'une femme de chambre
 
 Radu Jude · 2026
 
-![Still from Le Journal d’une femme de chambre](/assets/annual-selection/2026-05.png)
+![Still from Le Journal d'une femme de chambre](/assets/annual-selection/2026-05.png)
 
-Christmas is approaching: time to revisit a distinctive Christmas film. Its tone changes rapidly. The more offensive, vulgar, perverse and immoral performances in Radu Jude's repertoire belong to the theatrical passages; the real, emotional, direct and simple expressions seen through a phone camera belong to the video calls; political jokes and satire belong to the passages filming everyday life in a more conventional manner. Then there are the passages recounting Mirbeau's Romanian story. Each strand is broken into small fragments, sometimes merely juxtaposed, sometimes wittily illuminating one another. When “performance” draws attention to itself, it is often at its most dangerous: rehearsals on stage; compulsory performances within employment relations and social identities; the performance for a daughter, mediated by a video call. There is never a firm resolution, only a determination to see a joke through. The French spaces are false spaces in the Buñuelian sense, while the Romanian home feels very real, even through a video call. It is as though the daughter can belong only to a distant, intimate space, while the mother can inhabit only a constructed, satirical one. Leaving the daughter's response unfilmed is a narrative ellipsis. It is difficult to imagine how she could eventually make this possible move.
+Christmas is approaching: time to revisit a distinctive Christmas film. Its tone changes rapidly. The more offensive, vulgar, perverse and immoral performances in Radu Jude's repertoire belong to the theatrical passages; the real, emotional, direct and simple expressions seen through a phone camera belong to the video calls; political jokes and satire belong to the passages filming everyday life in a more conventional manner. Then there are the passages recounting Mirbeau's Romanian story. Each strand is broken into small fragments, sometimes merely juxtaposed, sometimes wittily illuminating one another. When "performance" draws attention to itself, it is often at its most dangerous: rehearsals on stage; compulsory performances within employment relations and social identities; the performance for a daughter, mediated by a video call. There is never a firm resolution, only a determination to see a joke through. The French spaces are false spaces in the Buñuelian sense, while the Romanian home feels very real, even through a video call. It is as though the daughter can belong only to a distant, intimate space, while the mother can inhabit only a constructed, satirical one. Leaving the daughter's response unfilmed is a narrative ellipsis. It is difficult to imagine how she could eventually make this possible move.
 
 ## No. 4 · The Day She Returns
 
@@ -89,7 +89,7 @@ Emmanuel Marre · 2026
 
 ![Still from Notre Salut](/assets/annual-selection/2026-02.png)
 
-There is no clear trajectory of moral decline. Instead, trivial actions piece together the workings of this absurd system. Once the institution takes shape, he is trapped within it. The film never tries to give concrete form to an abstract “evil”; rather, telephones, dining tables, typewriters and so on establish a pointless, concrete order in which subjective judgement and action gradually disappear, in keeping with Arendt's account. Scenes unfold in fragments, sometimes with voice-over taking precedence over events. The camera records pauses and movements between negotiation, calculation, obedience and self-persuasion. There are gaps, and these gaps are themselves part of the mechanism by which reality operates. So we dance, play some popular music and ignore our differences. Amid a tone that seems rather comical and uncanny, a terrifying fascism takes shape.
+There is no clear trajectory of moral decline. Instead, trivial actions piece together the workings of this absurd system. Once the institution takes shape, he is trapped within it. The film never tries to give concrete form to an abstract "evil"; rather, telephones, dining tables, typewriters and so on establish a pointless, concrete order in which subjective judgement and action gradually disappear, in keeping with Arendt's account. Scenes unfold in fragments, sometimes with voice-over taking precedence over events. The camera records pauses and movements between negotiation, calculation, obedience and self-persuasion. There are gaps, and these gaps are themselves part of the mechanism by which reality operates. So we dance, play some popular music and ignore our differences. Amid a tone that seems rather comical and uncanny, a terrifying fascism takes shape.
 
 ## No. 1 · Soudain
 
@@ -112,4 +112,4 @@ Beyond the ten films selected above, these are other films from the year that le
 **A Vida Luminosa (The Luminous Life)** by *João Rosas* · 2025
 **Resident Evil** by *Zach Cregger* · 2026
 **Seis meses en el edificio rosa con azul (Six Months in the Pink and Blue Building)** by *Bruno Santamaría Razo* · 2026
-**Carmen l’oiseau rebelle** by *Sébastien Laudenbach* · 2026
+**Carmen l'oiseau rebelle** by *Sébastien Laudenbach* · 2026

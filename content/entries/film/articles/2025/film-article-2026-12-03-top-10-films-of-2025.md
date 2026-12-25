@@ -112,4 +112,4 @@ Beyond the ten films selected above, these are other films from the year that le
 **The Phoenician Scheme** by *Wes Anderson* · 2025
 **Deux pianos (Two Pianos)** by *Arnaud Desplechin* · 2025
 **Castration Movie Anthology ii. The Best of Both Worlds** by *Louise Weard* · 2025
-**L’Aventura** by *Sophie Letourneur* · 2025
+**L'Aventura** by *Sophie Letourneur* · 2025

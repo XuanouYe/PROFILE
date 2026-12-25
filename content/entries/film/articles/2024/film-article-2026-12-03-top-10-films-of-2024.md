@@ -105,7 +105,7 @@ Beyond the ten films selected above, these are other films from the year that le
 
 **Pianoforte** by *Jakub Piątek* · 2023
 **An Unfinished Film** by *Lou Ye* · 2024
-**L’Empire (The Empire)** by *Bruno Dumont* · 2024
+**L'Empire (The Empire)** by *Bruno Dumont* · 2024
 **All We Imagine as Light** by *Payal Kapadia* · 2024
 **La Bête (The Beast)** by *Bertrand Bonello* · 2023
 **Grand Tour** by *Miguel Gomes* · 2024
