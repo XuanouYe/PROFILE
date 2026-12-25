@@ -24,4 +24,6 @@ metadata:
   Orchestra: Orchestre de Paris
   Venue: Shanghai Oriental Art Center
   Performance date: 2026-04-17
+related:
+  - music-log-2026-04-18-salonen-capucon-mozart
 ---

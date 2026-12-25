@@ -11,9 +11,9 @@ rating: 3
 performanceIds:
   - paris-opera-2026-11-15-das-rheingold-heras-casado
 related:
-  - music-log-2026-11-22-heras-casado-goetterdaemmerung
   - opera-log-2026-11-17-die-walkure-calixto-bieito
   - music-log-2026-11-19-heras-casado-siegfried
+  - music-log-2026-11-22-heras-casado-goetterdaemmerung
 metadata:
   Opera: Das Rheingold
   Director: Calixto Bieito

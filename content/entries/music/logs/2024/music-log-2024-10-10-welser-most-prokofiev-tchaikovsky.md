@@ -18,4 +18,7 @@ metadata:
   Orchestra: Symphonieorchester des Bayerischen Rundfunks
   Venue: Isarphilharmonie
   Performance date: 10 October 2024
+related:
+  - music-log-2026-10-02-welser-most-schultz
+  - music-log-2026-10-03-welser-most-domestica
 ---

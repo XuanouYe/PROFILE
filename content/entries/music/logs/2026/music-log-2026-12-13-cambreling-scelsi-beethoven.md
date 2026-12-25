@@ -20,6 +20,9 @@ metadata:
   Orchestra: Symphoniker Hamburg
   Venue: Laeiszhalle
   Performance date: 2026-12-13
+related:
+  - music-log-2026-09-20-cambreling-holloway
+  - music-log-2026-11-29-cambreling-ridout-mozart
 ---
 
 Scelsi changed the way the entire concert was heard. *The Nutcracker* seemed to have almost nothing to do with dance anymore, yet it was also more than a familiar fixture of a concert approaching Christmas. Different instruments shaped different sounds as though shaping different characters. At the same time, a modern, analytical approach brought Beethoven's rhythmic construction into focus: how a simple opening grows into a symphony of immense energy; how voices moving at different rates can be perceived simultaneously; how contrapuntal relationships are articulated. It also drew attention to what remains constant, or perhaps changes only minutely, within the vast work that is the Seventh Symphony.

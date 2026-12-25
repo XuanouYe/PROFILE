@@ -20,4 +20,7 @@ metadata:
   Orchestra: Budapest Festival Orchestra
   Venue: Liszt Academy Budapest
   Performance date: 13 December 2024
+related:
+  - music-log-2026-10-31-honeck-frang
+  - music-log-2026-12-20-honeck-beethoven-9
 ---

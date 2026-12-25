@@ -18,6 +18,8 @@ metadata:
   Orchestra: Koninklijk Concertgebouworkest
   Venue: Elbphilharmonie
   Performance date: 2026-11-10
+related:
+  - music-log-2026-12-23-makela-gabetta-mozart-tchaikovsky
 ---
 
 Hardly did I expect to encounter a "perfect" performance in the concert hall, especially with the young Klaus Mäkelä. For me, some of his commercial recordings with the Oslo Philharmonic is quite interesting, particularly his Sibelius and Shostakovich symphonies, with an unusual ear for unusual details in the music, finding unexpected ways to bring them out. Tonight's performance of Dvořák's Seventh Symphony with the Royal Concertgebouw Orchestra seemed to follow that tendency. Mäkelä deliberately drew attention to "strange" moments that might otherwise have blended into the larger musical argument. In the second half, in Bartók's *Bluebeard's Castle*, that slightly unfamiliar tone found a more direct expression in the constantly shifting sonorities, colours and psychological states of the music itself.

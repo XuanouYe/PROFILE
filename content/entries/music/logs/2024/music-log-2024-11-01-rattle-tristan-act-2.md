@@ -15,4 +15,11 @@ metadata:
   Orchestra: Symphonieorchester des Bayerischen Rundfunks
   Venue: Isarphilharmonie
   Performance date: 3 November 2024
+related:
+  - music-log-2024-11-07-rattle-mahler-7
+  - music-log-2024-11-14-rattle-ligeti-wagner-bruckner-9
+  - music-log-2024-11-16-rattle-cho-brahms
+  - music-log-2025-02-07-rattle-mozart-symphonies
+  - music-log-2025-02-13-rattle-brahms-requiem
+  - music-log-2025-03-22-rattle-musica-viva
 ---

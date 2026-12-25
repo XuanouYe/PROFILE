@@ -22,6 +22,8 @@ metadata:
   Orchestra: Orchestre de Paris
   Venue: Shanghai Oriental Art Center
   Performance date: 2026-04-18
+related:
+  - music-log-2026-04-18-salonen-capucon-bartok
 ---
 
 From the opening of the second movement of Sibelius's Fifth Symphony, _Andante mosso, quasi allegretto_, two lines pursue their own courses. The woodwinds and horns form a sustained harmonic layer, holding a long note as steady as a pivot, while pizzicato strings alternate with short notes on the flute. The conductor must shape how one note disappears and the next emerges, coordinating the grain of wind articulation and plucked strings, balancing each note's particular decay within the music's overall motion. The sustained and detached lines remain distinctly audible, gradually coming forward and then receding. An accompanying voice imperceptibly comes to the fore. Repeated and recombined, a simple rhythmic figure changes the way an entire passage moves. Each line has its own rate and manner of change. With his attention to articulation, Salonen makes the handovers between sections seamless. Almost before we notice, another group of instruments has taken over, as though one sound were growing naturally inside another. This gesture of carrying the line forward is repeated and extended.

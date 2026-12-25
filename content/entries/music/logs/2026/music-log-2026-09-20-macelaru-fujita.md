@@ -22,4 +22,6 @@ metadata:
   Orchestra: NDR Elbphilharmonie Orchester
   Venue: Elbphilharmonie
   Performance date: 2026-09-20
+related:
+  - music-log-2026-12-12-macelaru-hornung-strauss
 ---

@@ -20,4 +20,6 @@ metadata:
   Orchestra: Die Deutsche Kammerphilharmonie Bremen
   Venue: Elbphilharmonie
   Performance date: 2026-12-17
+related:
+  - music-log-2026-11-25-paavo-jarvi-mahler-5
 ---

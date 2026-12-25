@@ -22,4 +22,6 @@ metadata:
   Orchestra: Koninklijk Concertgebouworkest
   Venue: Concertgebouw
   Performance date: 2026-10-25
+related:
+  - music-log-2026-10-30-minasi-ferrandez
 ---

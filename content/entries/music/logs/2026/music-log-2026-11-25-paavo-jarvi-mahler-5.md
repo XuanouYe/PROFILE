@@ -18,6 +18,8 @@ metadata:
   Orchestra: Tonhalle-Orchester Zürich
   Venue: Elbphilharmonie
   Performance date: 2026-11-25
+related:
+  - music-log-2026-12-17-paavo-jarvi-kobekina-schubert-schumann
 ---
 
 Articulation, attack, and balance between sections were neglected. The tempo flexibility was decent.

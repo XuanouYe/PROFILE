@@ -1,10 +1,11 @@
 import {execFileSync} from 'node:child_process';
 import {fileURLToPath} from 'node:url';
 import path from 'node:path';
+import {pendingRelationships} from './relationships.mjs';
 import YAML from 'yaml';
 
 const roots = ['.github/', '.githooks/', '.obsidian/', 'scripts/', 'tests/', 'templates/', 'public/'];
-const rootFiles = new Set(['.gitignore', '.cursor/rules/page-quotes.mdc', 'README.md', 'EDITING.md', 'Preview.command', 'package.json', 'pnpm-lock.yaml', 'site.config.json']);
+const rootFiles = new Set(['.gitignore', 'AGENTS.md', '.cursor/rules/performance-related.mdc', '.cursor/rules/page-quotes.mdc', 'README.md', 'EDITING.md', 'Preview.command', 'package.json', 'pnpm-lock.yaml', 'site.config.json']);
 const privatePaths = /^(?:\.private\/|content\/(?:drafts|sources|imports|examples)\/|scripts\/import-notion\.mjs$|node_modules\/|dist\/|\.preview\/|\.pnpm-store\/|\.obsidian\/(?:plugins\/|cache\/|workspace|appearance\.json))/;
 const notionUrl = /https?:\/\/(?:[\w-]+\.)?(?:notion\.so|notion\.site|notion\.com)(?:[/:?#]|$)/i;
 export function publicContentIssue(file, source = '') {
@@ -24,11 +25,18 @@ export function checkPublicContent({staged = false, ref = 'HEAD'} = {}) {
   const args = staged ? ['ls-files', '--cached', '-z'] : ['ls-tree', '-r', '--name-only', '-z', ref];
   const files = execFileSync('git', args, {encoding:'utf8'}).split('\0').filter(Boolean);
   const problems = [];
+  const entries = [];
   for (const file of files) {
     const source = /^content\/(?:entries|translations\/en)\/.*\.md$/.test(file)
       ? execFileSync('git', ['show', staged ? `:${file}` : `${ref}:${file}`], {encoding:'utf8'}) : '';
     const issue = publicContentIssue(file, source);
     if (issue) problems.push(`${file}: ${issue}`);
+    else if (file.startsWith('content/entries/') && source) {
+      entries.push(YAML.parse(source.match(/^---\r?\n([\s\S]*?)\r?\n---/)[1]));
+    }
+  }
+  for (const slug of pendingRelationships(entries).keys()) {
+    problems.push(`${slug}: run node scripts/sync-related.mjs and stage all affected entries together.`);
   }
   if (problems.length) throw new Error('Public repository check failed:\n' + problems.join('\n'));
   console.log(`Public repository check passed for ${files.length} files.`);

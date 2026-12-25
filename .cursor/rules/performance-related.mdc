@@ -1,0 +1,6 @@
+---
+description: 维护 Music 与 Opera 演出的双向关联
+alwaysApply: true
+---
+
+新增、导入、修改演出时遵循 AGENTS.md 和 EDITING.md。运行 `node scripts/sync-related.mjs` 并用 `node scripts/sync-related.mjs --check` 验证，同一次修改必须包含新旧条目的双向 `related` 更新。

@@ -18,6 +18,12 @@ subject: music
 longform: true
 rating: 5
 medium: live
+related:
+  - music-log-2024-11-01-currentzis-utopia-mahler-5
+  - music-log-2025-11-27-currentzis-ring-without-words
+  - music-log-2025-11-29-currentzis-ring-without-words
+  - music-log-2025-11-30-currentzis-tchaikovsky-strauss
+  - music-log-2026-11-14-currentzis-utopia-lozakovich
 ---
 
 In November 2025, Teodor Currentzis returned to China with musicAeterna to perform Lorin Maazel's arrangement of *The Ring Without Words*. At Thursday's performance in Shanghai, the orchestra's cohesion and dynamic responsiveness were noticeably stronger than in the somewhat loose performance the previous evening, 26 November. Currentzis's expansive fluctuations of tempo established a distinctive logic for shaping Wagner's musical images, giving this condensed epic powerful dramatic tension.

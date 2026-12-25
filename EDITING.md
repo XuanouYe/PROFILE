@@ -31,7 +31,12 @@
 
 例如：`opera-log-2026-11-01-die-walkure-claus-guth`。文件名必须与 slug 一致，存放在 `content/entries/opera/logs/2026/`。歌剧短记录的描述使用作品名与导演名；音乐会记录使用指挥、独奏者或节目关键词；文章使用有意义的英文标题关键词。不要再用随机编号作为描述。
 
-Music 现场和 Opera 条目会按 `metadata.Conductor` 自动双向关联，跨类别生效。请统一指挥姓名的拼写，无需手填同指挥的 `related`。Related 按 `Performance date` 从早到晚排列，多场取最早日期，缺失时按发布日期排序。录音不参与指挥匹配，手动关联仍然保留。
+## 演出条目的双向关联
+
+1. 新增或批量导入 Music 现场、Opera 时，统一填写 `metadata.Conductor` 和 `metadata.Performance date`。同一指挥跨年份、跨类别的所有公开演出都要两两互链。录音和空指挥不自动匹配。
+2. 移入公开目录后运行 `node scripts/sync-related.mjs`。新条目的 YAML `related` 要列出全部匹配的旧 slug，每个旧条目也要写入新 slug。保留人工关联，排除自身和重复项。按演出日期升序排列，多场取最早日期，缺失时用发布日期，同日按 slug 排序。Related 链接只显示原始标题，同名演出分别保留，不加日期或其他区分标记。
+3. 运行 `node scripts/sync-related.mjs --check`，将新旧文件一起提交。提交检查会拦截漏写、单向或顺序错误的演出关联。
+4. 修改日期后重新同步。更正指挥时，先从双方删除仅由错误指挥产生的关联，再同步新指挥组。脚本保留已有链接，以免误删人工关联。
 
 已发布的 slug 应保持稳定；确需修改时，把旧 slug 加入 `aliases` 列表，网站会生成旧网址到新网址的跳转。旧中文文章的 `/en/` 地址也会保留跳转。`related` 内引用的 slug 和正文中的站内链接应同步更新；英文翻译文件名也要改为新 slug。
 

@@ -15,4 +15,6 @@ metadata:
   Orchestra: Klangforum Wien & 50 pianists
   Venue: Zhejiang Conservatory of Music
   Performance date: 2025-10-30
+related:
+  - music-log-2025-10-28-kalitzke-filidei-haas
 ---

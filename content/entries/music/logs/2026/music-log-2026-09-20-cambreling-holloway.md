@@ -22,4 +22,7 @@ metadata:
   Orchestra: Symphoniker Hamburg
   Venue: Laeiszhalle
   Performance date: 2026-09-20
+related:
+  - music-log-2026-11-29-cambreling-ridout-mozart
+  - music-log-2026-12-13-cambreling-scelsi-beethoven
 ---

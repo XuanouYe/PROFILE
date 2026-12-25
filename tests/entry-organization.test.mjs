@@ -37,3 +37,18 @@ test('aliases reject unsafe names, duplicates and route collisions',async()=>{
     }
   } finally { await fs.rm(root,{recursive:true,force:true}); }
 });
+
+test('adding a performance updates both new and older YAML lists in date order', async () => {
+  const {pendingRelationships} = await import('../scripts/relationships.mjs');
+  const show = (slug, date, related) => ({subject:'opera', slug, related,
+    metadata:{Conductor:'Same', 'Performance date':date}});
+  const group = [show('first','2025-01-01',['last']), show('last','2025-03-01',['first']),
+    {...show('new','2025-02-01'), subject:'music', medium:'live'}];
+  const changes = pendingRelationships(group);
+  assert.deepEqual(Object.fromEntries(changes), {
+    first:['new','last'], last:['first','new'], new:['first','last']
+  });
+  for (const entry of group) entry.related = changes.get(entry.slug);
+  assert.equal(pendingRelationships(group).size, 0);
+  assert.equal(pendingRelationships(await loadEntries(process.cwd())).size, 0);
+});

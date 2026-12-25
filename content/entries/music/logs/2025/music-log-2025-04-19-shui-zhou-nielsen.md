@@ -18,4 +18,6 @@ metadata:
   Orchestra: Hangzhou Philharmonic Orchestra
   Venue: Hangzhou Grand Theatre
   Performance date: 2025-04-19
+related:
+  - music-log-2024-06-29-lan-shui-luo-bruckner-7
 ---

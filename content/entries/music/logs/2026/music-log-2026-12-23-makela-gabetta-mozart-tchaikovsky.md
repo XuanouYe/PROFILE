@@ -20,4 +20,6 @@ metadata:
   Orchestra: Koninklijk Concertgebouworkest
   Venue: Concertgebouw
   Performance date: 2026-12-23
+related:
+  - music-log-2026-11-10-makela-concertgebouworkest
 ---

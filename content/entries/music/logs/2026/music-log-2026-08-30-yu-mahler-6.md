@@ -17,4 +17,6 @@ metadata:
   Orchestra: Ningbo Symphony Orchestra
   Venue: Ningbo Grand Theatre
   Performance date: 2026-08-30
+related:
+  - music-log-2025-11-28-yu-mullova-berg-schoenberg
 ---

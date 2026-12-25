@@ -22,4 +22,6 @@ metadata:
   Orchestra: Konzerthausorchester Berlin
   Venue: Konzerthaus Berlin
   Performance date: 2026-10-30
+related:
+  - music-log-2026-10-25-minasi-fujita
 ---

@@ -15,4 +15,6 @@ metadata:
   Orchestra: Hangzhou Philharmonic Orchestra
   Venue: Hangzhou Grand Theatre
   Performance date: 2025-11-22
+related:
+  - music-log-2025-12-21-stenz-lortie-mozart-strauss
 ---

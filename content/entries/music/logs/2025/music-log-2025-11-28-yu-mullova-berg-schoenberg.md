@@ -20,4 +20,6 @@ metadata:
   Orchestra: Hangzhou Philharmonic Orchestra
   Venue: Hangzhou Grand Theatre
   Performance date: 2025-11-28
+related:
+  - music-log-2026-08-30-yu-mahler-6
 ---

@@ -18,4 +18,7 @@ metadata:
   Orchestra: Rotterdam Philharmonic Orchestra
   Venue: de Doelen
   Performance date: 2026-12-20
+related:
+  - music-log-2024-12-13-honeck-rusinek-haydn-mozart
+  - music-log-2026-10-31-honeck-frang
 ---

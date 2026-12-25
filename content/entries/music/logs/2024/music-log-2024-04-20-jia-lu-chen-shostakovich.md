@@ -20,4 +20,6 @@ metadata:
   Orchestra: China NCPA Orchestra
   Venue: Hangzhou Grand Theatre
   Performance date: 2024-04-20
+related:
+  - music-log-2024-01-20-jia-lu-bruckner-3
 ---

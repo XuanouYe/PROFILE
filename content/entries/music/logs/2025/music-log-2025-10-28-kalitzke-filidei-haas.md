@@ -20,4 +20,6 @@ metadata:
   Orchestra: Klangforum Wien
   Venue: Zhejiang Conservatory of Music
   Performance date: 2025-10-28
+related:
+  - music-log-2025-10-30-kalitzke-haas-11000-saiten
 ---

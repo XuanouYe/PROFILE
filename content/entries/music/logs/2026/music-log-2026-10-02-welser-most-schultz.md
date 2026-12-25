@@ -20,4 +20,7 @@ metadata:
   Orchestra: The Cleveland Orchestra
   Venue: Elbphilharmonie
   Performance date: 2026-10-02
+related:
+  - music-log-2024-10-10-welser-most-prokofiev-tchaikovsky
+  - music-log-2026-10-03-welser-most-domestica
 ---

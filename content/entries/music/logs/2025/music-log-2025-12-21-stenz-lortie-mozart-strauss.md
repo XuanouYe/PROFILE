@@ -22,4 +22,6 @@ metadata:
   Orchestra: Shanghai Symphony Orchestra
   Venue: Jaguar Shanghai Symphony Hall
   Performance date: 2025-12-21
+related:
+  - music-log-2025-11-22-stenz-gotterdammerung
 ---
