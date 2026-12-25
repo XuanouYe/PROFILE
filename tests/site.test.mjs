@@ -118,3 +118,20 @@ test('text palette meets WCAG AA on paper and filter wash',async()=>{
   const luminance = hex => hex.match(/\w\w/g).map(v=>parseInt(v,16)/255).map(v=>v<=.04045?v/12.92:((v+.055)/1.055)**2.4).reduce((sum,v,i)=>sum+v*[.2126,.7152,.0722][i],0);
   for(const ink of ['ink','muted','accent'].map(color)) for(const paper of ['paper','wash'].map(color)) assert.ok((luminance(paper)+.05)/(luminance(ink)+.05)>=4.5);
 });
+
+test('performances link both ways across subjects, ordered by performance date', async () => {
+  const {relatedEntries} = await import('../scripts/localized.mjs');
+  const live = {subject:'music', medium:'live', slug:'live', publicationDate:'2025-03-01',
+    metadata:{Conductor:'Järvi', 'Performance date':'20 December 2024'}};
+  const opera = {subject:'opera', slug:'opera', related:['live'], publicationDate:'2025-01-01',
+    metadata:{Conductor:' JÄRVI ', 'Performance date':'2025-01-01'}};
+  const early = {...live, slug:'early', metadata:{Conductor:'Järvi', 'Performance date':'2025-02-01\n2024-12-10'}};
+  const other = {...opera, slug:'other', metadata:{Conductor:'Other'}};
+  const blank = {subject:'opera', slug:'blank'};
+  const all = [opera, live, early, other, blank, {...blank, slug:'empty'}, {...live, slug:'disc', medium:'recording'}];
+  const links = entry => relatedEntries(entry, all).map(e => e.slug);
+  assert.deepEqual(links(live), ['early','opera','other']);
+  assert.deepEqual(links(early), ['live','opera']);
+  assert.deepEqual(links(opera), ['early','live']);
+  assert.deepEqual(links(blank), []);
+});
