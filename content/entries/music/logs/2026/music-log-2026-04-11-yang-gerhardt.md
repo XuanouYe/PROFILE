@@ -10,7 +10,7 @@ language: en
 subject: music
 longform: false
 medium: live
-rating: 3.5
+rating: 4
 metadata:
   Programme: |-
     Antonín Dvořák：Cello Concerto in B minor, Op. 104, B. 191（Cello: Alban Gerhardt）

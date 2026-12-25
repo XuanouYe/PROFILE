@@ -10,7 +10,7 @@ language: en
 subject: music
 longform: false
 medium: live
-rating: 5
+rating: 4.5
 metadata:
   Programme: |-
     Claude Debussy：Prélude à l’après-midi d’un faune, L. 86
