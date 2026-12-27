@@ -8,7 +8,7 @@ language: en
 subject: music
 longform: false
 medium: live
-rating: 4
+rating: 3.5
 metadata:
   Programme: |-
     Anton Arensky: Variations on a Theme by Tchaikovsky, Op. 35a
