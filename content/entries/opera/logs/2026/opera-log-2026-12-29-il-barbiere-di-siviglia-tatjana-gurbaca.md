@@ -7,7 +7,7 @@ draft: false
 language: en
 subject: opera
 longform: false
-rating: null
+rating: 3
 metadata:
   Opera: Il barbiere di Siviglia
   Director: Tatjana Gürbaca

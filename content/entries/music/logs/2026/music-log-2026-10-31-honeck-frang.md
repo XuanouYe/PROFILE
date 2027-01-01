@@ -10,7 +10,7 @@ language: en
 subject: music
 longform: false
 medium: live
-rating: 4
+rating: 4.5
 metadata:
   Programme: |-
     Julia Perry：A Short Piece for Orchestra

@@ -7,7 +7,7 @@ draft: false
 language: en
 subject: opera
 longform: false
-rating: null
+rating: 3
 metadata:
   Opera: Ruslan and Lyudmila
   Director: Alexandra Szemerédy & Magdolna Parditka
