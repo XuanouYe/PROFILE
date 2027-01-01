@@ -1,8 +1,6 @@
 ---
 title: 'How "Light" Projected onto a "Screen" Becomes a Deception'
 slug: film-article-2026-12-30-little-odessa
-aliases:
-  - film-article-2027-01-01-little-odessa
 publicationDate: 2026-12-30
 excerpt: "In Little Odessa, James Gray discovers how our own eyes can betray us, how cinema can deceive us."
 draft: false
